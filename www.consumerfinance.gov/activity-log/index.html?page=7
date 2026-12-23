@@ -1,0 +1,3503 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb# ">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+    <title>Recent updates | Consumer Financial Protection Bureau</title>
+    <meta name="template" content="v1/activity-log/index.html">
+    <meta name="description"
+          content="Find the latest Bureau activities and publications.">
+      <link rel="canonical" href="https://www.consumerfinance.gov/activity-log/">
+      <meta property="og:url" content="https://www.consumerfinance.gov/activity-log/">
+    <meta property="og:title" content="Recent updates | Consumer Financial Protection Bureau">
+    <meta property="og:type" content="website">
+        <meta property="og:image"
+              content="https://www.consumerfinance.gov/static/img/logo_open-graph_facebook.d0dedfbe1787.png">
+        <meta property="twitter:image"
+              content="https://www.consumerfinance.gov/static/img/logo_open-graph_twitter.ebc43e92acd1.png">
+    <meta property="og:description"
+          content="Find the latest Bureau activities and publications.">
+    <meta property="og:site_name" content="Consumer Financial Protection Bureau">
+    <meta property="fb:app_id" content="210516218981921">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="preload"
+          href="/static/fonts/source-sans-3-latin-wght-normal.9ef356ea553a.woff2"
+          as="font"
+          type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/js/routes/common.53784a340a57.js" as="script">
+    <link rel="preconnect" href="//google-analytics.com/" crossorigin>
+    <link rel="dns-prefetch" href="//google-analytics.com/">
+    <link rel="preconnect" href="//googletagmanager.com/" crossorigin>
+    <link rel="dns-prefetch" href="//googletagmanager.com/">
+    <link rel="preconnect" href="//js-agent.newrelic.com/" crossorigin>
+    <link rel="dns-prefetch" href="//js-agent.newrelic.com/">
+    <link rel="dns-prefetch" href="//ytimg.com/">
+    <link rel="dns-prefetch" href="//doubleclick.net/">
+</head>
+<body>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KMMLRS"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <div class="a-overlay u-hidden"></div>
+    <div class="skip-nav">
+        <a class="a-btn skip-nav__link"
+          href="#main">
+            Skip to main content
+        </a>
+    </div>
+<header class="o-header o-header--mega-menu">
+    <div class="m-global-eyebrow
+                m-global-eyebrow--horizontal">
+        <div class="wrapper
+                    wrapper--match-content">
+<cfpb-tagline
+  aria-label="Official website of the United States government">
+  An official website of the
+  <span class="u-nowrap">United States government</span>
+</cfpb-tagline>
+            <div class="m-global-eyebrow__actions">
+                <span class="m-global-eyebrow__phone">
+                    <a href="tel:+1-855-411-2372">(855) 411-2372</a>
+                </span>
+            </div>
+        </div>
+    </div>
+    <div class="o-header__content">
+        <div class="wrapper wrapper--match-content">
+            <a class="o-header__logo u-link-text-is-url" href="/">
+<img alt="Consumer Financial Protection Bureau" class="o-header__logo-img" height="50" sizes="(max-width: 900px) 161px, 237px" src="/static/img/logo_237x50.c7c2ba6c929f.png" srcset="/static/img/logo_161x34.4afedaf12f6b.png 161w,
+                             /static/img/logo_161x34@2x.fff273f43f0a.png 322w,
+                             /static/img/logo_161x34@3x.f2571ba0e5b0.png 483w,
+                             /static/img/logo_161x34@4x.ea36178a3ff3.png 644w,
+                             /static/img/logo_237x50.c7c2ba6c929f.png 237w,
+                             /static/img/logo_237x50@2x.1a8febf782f9.png 474w" width="237"/>
+</a>
+    <div class="m-global-header-cta">
+        <a class="a-link" href="/complaint/">
+            <cfpb-icon name="complaint"></cfpb-icon>
+            <span class="a-link__text">Submit a Complaint</span>
+        </a>
+    </div>
+            <div class="m-global-search"
+     data-js-hook="behavior_flyout-menu">
+    <div class="m-global-search__fallback">
+        <a rel="nofollow" href="/search/">
+            Search
+        </a>
+    </div>
+    <button class="m-global-search__trigger"
+            data-js-hook="behavior_flyout-menu_trigger"
+            aria-label="Search the consumerfinance.gov website">
+        <span class="m-global-search__trigger-open-label">
+            <cfpb-icon name="search"></cfpb-icon>
+            <span class="u-hide-on-mobile">Search</span>
+        </span>
+        <span class="m-global-search__trigger-close-label">
+            <cfpb-icon name="error"></cfpb-icon>
+            <span class="u-hide-on-mobile">Close</span>
+        </span>
+    </button>
+    <div class="m-global-search__content
+                u-hidden"
+         data-js-hook="behavior_flyout-menu_content"
+         role="search">
+        <form class="m-global-search__content-form"
+              action="/search/"
+              method="get">
+<div class="o-search-input">
+    <div class="o-search-input__input">
+        <label for="m-global-search_query"
+               class="o-search-input__input-label">
+            <cfpb-icon name="search"></cfpb-icon>
+        </label>
+        <input type="search"
+               id="m-global-search_query"
+               name="q"
+               value=""
+               class="a-text-input"
+               placeholder="Search the CFPB"
+               title="Search the CFPB"
+               autocomplete="off"
+               maxlength="75"
+               aria-label="Search for your question"
+               >
+        <button type="reset"
+                onclick="document.getElementById('m-global-search_query').setAttribute('value','')"
+                aria-label="Clear search"
+                title="Clear search">
+            <cfpb-icon name="error"></cfpb-icon>
+        </button>
+    </div>
+    <button class="a-btn"
+            type="submit"
+            aria-label="Search the CFPB">
+        Search
+    </button>
+</div>
+        </form>
+    </div>
+</div>
+<nav class="o-mega-menu
+            u-hidden"
+     data-js-hook="behavior_flyout-menu"
+     aria-label="Main menu">
+    <button class="o-mega-menu__trigger"
+            data-js-hook="behavior_flyout-menu_trigger"
+            aria-haspopup="menu">
+        <span class="o-mega-menu__trigger-open">
+            <cfpb-icon name="menu"></cfpb-icon>
+            <span class="u-visually-hidden">
+                Open the main menu
+            </span>
+        </span>
+        <span class="o-mega-menu__trigger-close">
+            <cfpb-icon name="error"></cfpb-icon>
+            <span class="u-visually-hidden">
+                Close the main menu
+            </span>
+        </span>
+    </button>
+<div class="o-mega-menu__content o-mega-menu__content-1"
+     aria-label="Main menu submenu"
+     role="navigation"
+     data-js-hook="behavior_flyout-menu_content">
+    <div class="o-mega-menu__content-wrapper o-mega-menu__content-1-wrapper">
+        <div class="o-mega-menu__content-lists o-mega-menu__content-1-lists">
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-1-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-1-list">
+            <ul
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-1-item o-mega-menu__content-item--has-icon o-mega-menu__content-1-item--has-icon"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-1-link" href="/complaint/">
+<div aria-level="2" role="heading">
+<span class="o-mega-menu__content-link-icon-pre o-mega-menu__content-1-link-icon-pre"><cfpb-icon name="complaint"></cfpb-icon></span>
+        Submit a Complaint
+        </div>
+</a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-1-item"
+    data-js-hook=behavior_flyout-menu>
+    <a aria-haspopup="menu" class="o-mega-menu__content-link o-mega-menu__content-1-link o-mega-menu__content-link--has-children o-mega-menu__content-1-link--has-children" data-js-hook="behavior_flyout-menu_trigger" href="#">
+<div aria-level="2" role="heading">
+        Consumer Education
+        <span class="o-mega-menu__content-link-icon-post o-mega-menu__content-1-link-icon-post"><cfpb-icon name="right"></cfpb-icon></span>
+<span class="o-mega-menu__content-link-icon-closed o-mega-menu__content-1-link-icon-closed"><cfpb-icon name="down"></cfpb-icon></span>
+<span class="o-mega-menu__content-link-icon-open o-mega-menu__content-1-link-icon-open"><cfpb-icon name="up"></cfpb-icon></span>
+</div>
+</a>
+<div class="o-mega-menu__content o-mega-menu__content-2"
+     aria-label="Main menu submenu"
+     role="navigation"
+     data-js-hook="behavior_flyout-menu_content">
+    <button class="o-mega-menu__content-alt-trigger o-mega-menu__content-2-alt-trigger"
+            data-js-hook="behavior_flyout-menu_trigger">
+        <cfpb-icon name="left"></cfpb-icon>
+        Back
+    </button>
+    <div class="o-mega-menu__content-wrapper o-mega-menu__content-2-wrapper">
+        <div class="o-mega-menu__content-lists o-mega-menu__content-2-lists">
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+            <ul
+                aria-label="Consumer Education"
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/consumer-tools/"
+       >
+        Resources for Yourself
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="https://www.consumerfinance.gov/consumer-tools/educator-tools/"
+       >
+        Resources for Helping Others
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/about-us/newsroom/?categories=consumer-advisories"
+       >
+        Consumer Advisories
+    </a>
+</li>
+            </ul>
+        </div>
+    </div>
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+            <div role="heading"
+                 aria-level="3"
+                 aria-label="Money Topics"
+                 class="h5 o-mega-menu__group-heading"
+                 id="money-topics-menu">
+                 Money Topics
+            </div>
+            <ul
+                aria-labelledby="money-topics-menu"
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/consumer-tools/auto-loans/"
+       >
+        Auto Loans
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/consumer-tools/bank-accounts/"
+       >
+        Bank Accounts &amp; Services
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/consumer-tools/credit-cards/"
+       >
+        Credit Cards
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/consumer-tools/credit-reports-and-scores/"
+       >
+        Credit Reports &amp; Scores
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/consumer-tools/debt-collection/"
+       >
+        Debt Collection
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/consumer-tools/fraud/"
+       >
+        Fraud &amp; Scams
+    </a>
+</li>
+            </ul>
+        </div>
+    </div>
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+            <div role="heading"
+                 aria-level="3"
+                 aria-label="Money Topics continued"
+                 class="h5 o-mega-menu__group-heading o-mega-menu__group-heading--hidden"
+                 id="money-topics-continued-menu">
+                 Money Topics
+            </div>
+            <ul
+                aria-labelledby="money-topics-continued-menu"
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/consumer-tools/money-transfers/"
+       >
+        Money Transfers
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/consumer-tools/mortgages/"
+       >
+        Mortgages
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/consumer-tools/payday-loans/"
+       >
+        Payday Loans
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/consumer-tools/prepaid-cards/"
+       >
+        Prepaid Cards
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/consumer-tools/student-loans/"
+       >
+        Private Student Loans
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/consumer-tools/reverse-mortgages/"
+       >
+        Reverse Mortgages
+    </a>
+</li>
+            </ul>
+        </div>
+    </div>
+            <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+                <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+                    <div role="heading"
+                         aria-level="3"
+                         class="h5 o-mega-menu__group-heading">
+                        Additional Resources
+                    </div>
+                    <ul aria-label="Additional Resources">
+                        <li class="o-mega-menu__content-item o-mega-menu__content-2-item o-mega-menu__content-item--has-icon o-mega-menu__content-2-item--has-icon">
+                            <a class="a-link o-mega-menu__content-link o-mega-menu__content-2-link"
+                            href="/complaint/">
+                                <cfpb-icon name="complaint"></cfpb-icon>
+                                <span class="a-link__text">Submit a Complaint</span>
+                            </a>
+                        </li>
+                        <li class="o-mega-menu__content-item o-mega-menu__content-2-item o-mega-menu__content-item--has-icon o-mega-menu__content-2-item--has-icon">
+                            <a class="a-link o-mega-menu__content-link o-mega-menu__content-2-link"
+                            href="/accessibility/plain-writing/">
+                                <cfpb-icon name="open-quote"></cfpb-icon>
+                                <span class="a-link__text">Plain Writing</span>
+                            </a>
+                        </li>
+                        <li class="o-mega-menu__content-item o-mega-menu__content-2-item o-mega-menu__content-item--has-icon o-mega-menu__content-2-item--has-icon">
+                            <a class="a-link o-mega-menu__content-link o-mega-menu__content-2-link"
+                            href="/ask-cfpb/">
+                                <cfpb-icon name="lightbulb"></cfpb-icon>
+                                <span class="a-link__text">Browse Ask CFPB</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-1-item"
+    data-js-hook=behavior_flyout-menu>
+    <a aria-haspopup="menu" class="o-mega-menu__content-link o-mega-menu__content-1-link o-mega-menu__content-link--has-children o-mega-menu__content-1-link--has-children" data-js-hook="behavior_flyout-menu_trigger" href="/rules-policy/">
+<div aria-level="2" role="heading">
+        Rules &amp; Policy
+        <span class="o-mega-menu__content-link-icon-post o-mega-menu__content-1-link-icon-post"><cfpb-icon name="right"></cfpb-icon></span>
+<span class="o-mega-menu__content-link-icon-closed o-mega-menu__content-1-link-icon-closed"><cfpb-icon name="down"></cfpb-icon></span>
+<span class="o-mega-menu__content-link-icon-open o-mega-menu__content-1-link-icon-open"><cfpb-icon name="up"></cfpb-icon></span>
+</div>
+</a>
+<div class="o-mega-menu__content o-mega-menu__content-2"
+     aria-label="Main menu submenu"
+     role="navigation"
+     data-js-hook="behavior_flyout-menu_content">
+    <button class="o-mega-menu__content-alt-trigger o-mega-menu__content-2-alt-trigger"
+            data-js-hook="behavior_flyout-menu_trigger">
+        <cfpb-icon name="left"></cfpb-icon>
+        Back
+    </button>
+    <div class="o-mega-menu__content-wrapper o-mega-menu__content-2-wrapper">
+        <div class="o-mega-menu__content-overview o-mega-menu__content-2-overview o-mega-menu__content-overview-heading o-mega-menu__content-2-overview-heading">
+            <a class="o-mega-menu__content-overview-link o-mega-menu__content-2-overview-link"
+               href="/rules-policy/">
+                Rules &amp; Policy Overview
+            </a>
+        </div>
+        <div class="o-mega-menu__content-lists o-mega-menu__content-2-lists">
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+            <ul
+                aria-label="Rules & Policy"
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/rules-policy/final-rules/"
+       >
+        Final Rules
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/rules-policy/regulations/"
+       >
+        Interactive Regulations
+    </a>
+</li>
+            </ul>
+        </div>
+    </div>
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+            <ul
+                aria-label="Rules & Policy"
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/rules-policy/rules-under-development/"
+       >
+        Rules Under Development
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/rules-policy/notice-opportunities-comment/"
+       >
+        Notices and Opportunities to Comment
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/rules-policy/regulatory-agenda/"
+       >
+        Regulatory Agenda
+    </a>
+</li>
+            </ul>
+        </div>
+    </div>
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+            <ul
+                aria-label="Rules & Policy"
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/rules-policy/competition-innovation/"
+       >
+        Competition and Innovation
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/rules-policy/advisory-committees/"
+       >
+        Advisory Committees
+    </a>
+</li>
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-1-item"
+    data-js-hook=behavior_flyout-menu>
+    <a aria-haspopup="menu" class="o-mega-menu__content-link o-mega-menu__content-1-link o-mega-menu__content-link--has-children o-mega-menu__content-1-link--has-children" data-js-hook="behavior_flyout-menu_trigger" href="/enforcement/">
+<div aria-level="2" role="heading">
+        Enforcement
+        <span class="o-mega-menu__content-link-icon-post o-mega-menu__content-1-link-icon-post"><cfpb-icon name="right"></cfpb-icon></span>
+<span class="o-mega-menu__content-link-icon-closed o-mega-menu__content-1-link-icon-closed"><cfpb-icon name="down"></cfpb-icon></span>
+<span class="o-mega-menu__content-link-icon-open o-mega-menu__content-1-link-icon-open"><cfpb-icon name="up"></cfpb-icon></span>
+</div>
+</a>
+<div class="o-mega-menu__content o-mega-menu__content-2"
+     aria-label="Main menu submenu"
+     role="navigation"
+     data-js-hook="behavior_flyout-menu_content">
+    <button class="o-mega-menu__content-alt-trigger o-mega-menu__content-2-alt-trigger"
+            data-js-hook="behavior_flyout-menu_trigger">
+        <cfpb-icon name="left"></cfpb-icon>
+        Back
+    </button>
+    <div class="o-mega-menu__content-wrapper o-mega-menu__content-2-wrapper">
+        <div class="o-mega-menu__content-overview o-mega-menu__content-2-overview o-mega-menu__content-overview-heading o-mega-menu__content-2-overview-heading">
+            <a class="o-mega-menu__content-overview-link o-mega-menu__content-2-overview-link"
+               href="/enforcement/">
+                Enforcement Overview
+            </a>
+        </div>
+        <div class="o-mega-menu__content-lists o-mega-menu__content-2-lists">
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+            <ul
+                aria-label="Enforcement"
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/enforcement/payments-harmed-consumers/"
+       >
+        Payments to Harmed Consumers
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/enforcement/2025-enforcement-lookback/"
+       >
+        2025 Enforcement Lookback
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/enforcement/actions/"
+       >
+        Enforcement Actions
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/enforcement/investigatory-authority/"
+       >
+        Investigatory Authority
+    </a>
+</li>
+            </ul>
+        </div>
+    </div>
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+            <ul
+                aria-label="Enforcement"
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/enforcement/life-cycle-of-enforcement-action/"
+       >
+        Life Cycle of an Enforcement Action
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/enforcement/enforcement-principles/"
+       >
+        Enforcement Principles
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/enforcement/supervision-and-enforcement-priorities/"
+       >
+        Supervision and Enforcement Priorities
+    </a>
+</li>
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-1-item"
+    data-js-hook=behavior_flyout-menu>
+    <a aria-haspopup="menu" class="o-mega-menu__content-link o-mega-menu__content-1-link o-mega-menu__content-link--has-children o-mega-menu__content-1-link--has-children" data-js-hook="behavior_flyout-menu_trigger" href="/compliance/supervision-examinations/">
+<div aria-level="2" role="heading">
+        Supervision
+        <span class="o-mega-menu__content-link-icon-post o-mega-menu__content-1-link-icon-post"><cfpb-icon name="right"></cfpb-icon></span>
+<span class="o-mega-menu__content-link-icon-closed o-mega-menu__content-1-link-icon-closed"><cfpb-icon name="down"></cfpb-icon></span>
+<span class="o-mega-menu__content-link-icon-open o-mega-menu__content-1-link-icon-open"><cfpb-icon name="up"></cfpb-icon></span>
+</div>
+</a>
+<div class="o-mega-menu__content o-mega-menu__content-2"
+     aria-label="Main menu submenu"
+     role="navigation"
+     data-js-hook="behavior_flyout-menu_content">
+    <button class="o-mega-menu__content-alt-trigger o-mega-menu__content-2-alt-trigger"
+            data-js-hook="behavior_flyout-menu_trigger">
+        <cfpb-icon name="left"></cfpb-icon>
+        Back
+    </button>
+    <div class="o-mega-menu__content-wrapper o-mega-menu__content-2-wrapper">
+        <div class="o-mega-menu__content-overview o-mega-menu__content-2-overview o-mega-menu__content-overview-heading o-mega-menu__content-2-overview-heading">
+            <a class="o-mega-menu__content-overview-link o-mega-menu__content-2-overview-link"
+               href="/compliance/supervision-examinations/">
+                Supervision Overview
+            </a>
+        </div>
+        <div class="o-mega-menu__content-lists o-mega-menu__content-2-lists">
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+            <ul
+                aria-label="Supervision"
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/compliance/"
+       >
+        Compliance overview
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/compliance/compliance-resources/"
+       >
+        Compliance resources
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/compliance/guidance/"
+       >
+        Guidance
+    </a>
+</li>
+            </ul>
+        </div>
+    </div>
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+            <ul
+                aria-label="Supervision"
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/compliance/registration-and-submission-programs/"
+       >
+        Registration &amp; Submission Programs
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/compliance/consumer-complaint-program/"
+       >
+        Consumer Complaint Program
+    </a>
+</li>
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-1-item"
+    data-js-hook=behavior_flyout-menu>
+    <a aria-haspopup="menu" class="o-mega-menu__content-link o-mega-menu__content-1-link o-mega-menu__content-link--has-children o-mega-menu__content-1-link--has-children" data-js-hook="behavior_flyout-menu_trigger" href="/data-research/">
+<div aria-level="2" role="heading">
+        Data &amp; Research
+        <span class="o-mega-menu__content-link-icon-post o-mega-menu__content-1-link-icon-post"><cfpb-icon name="right"></cfpb-icon></span>
+<span class="o-mega-menu__content-link-icon-closed o-mega-menu__content-1-link-icon-closed"><cfpb-icon name="down"></cfpb-icon></span>
+<span class="o-mega-menu__content-link-icon-open o-mega-menu__content-1-link-icon-open"><cfpb-icon name="up"></cfpb-icon></span>
+</div>
+</a>
+<div class="o-mega-menu__content o-mega-menu__content-2"
+     aria-label="Main menu submenu"
+     role="navigation"
+     data-js-hook="behavior_flyout-menu_content">
+    <button class="o-mega-menu__content-alt-trigger o-mega-menu__content-2-alt-trigger"
+            data-js-hook="behavior_flyout-menu_trigger">
+        <cfpb-icon name="left"></cfpb-icon>
+        Back
+    </button>
+    <div class="o-mega-menu__content-wrapper o-mega-menu__content-2-wrapper">
+        <div class="o-mega-menu__content-overview o-mega-menu__content-2-overview o-mega-menu__content-overview-heading o-mega-menu__content-2-overview-heading">
+            <a class="o-mega-menu__content-overview-link o-mega-menu__content-2-overview-link"
+               href="/data-research/">
+                Data &amp; Research Overview
+            </a>
+        </div>
+        <div class="o-mega-menu__content-lists o-mega-menu__content-2-lists">
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+            <ul
+                aria-label="Data & Research"
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/data-research/research-reports/"
+       >
+        Reports
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/data-research/research-hub/"
+       >
+        Research Hub
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/data-research/consumer-complaints/"
+       >
+        Consumer Complaint Database
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/data-research/hmda/"
+       >
+        Mortgage Database (HMDA)
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/data-research/small-business-lending/"
+       >
+        Small Business Lending Database
+    </a>
+</li>
+            </ul>
+        </div>
+    </div>
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+            <ul
+                aria-label="Data & Research"
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/data-research/public-data-inventory/"
+       >
+        Public Data Inventory
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/data-research/consumer-credit-trends/"
+       >
+        Consumer Credit Trends
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/data-research/mortgage-performance-trends/"
+       >
+        Mortgage Performance Trends
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/data-research/financial-well-being-survey-data/"
+       >
+        Financial Well-Being Survey
+    </a>
+</li>
+            </ul>
+        </div>
+    </div>
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+            <ul
+                aria-label="Data & Research"
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/data-research/credit-card-data/"
+       >
+        Credit Card Surveys &amp; Agreements
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/data-research/prepaid-accounts/"
+       >
+        Prepaid Account Agreements
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/data-research/national-age-friendly-banking-survey-data/"
+       >
+        National Age-Friendly Banking Survey
+    </a>
+</li>
+            </ul>
+        </div>
+    </div>
+            <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+                <div class="o-mega-menu__content-list o-mega-menu__content-2-list o-mega-menu__content-list--featured o-mega-menu__content-2-list--featured">
+                    <div role="heading"
+                         aria-level="3"
+                         class="h5 o-mega-menu__group-heading">
+                        Featured
+                    </div>
+                    <ul aria-label="Featured">
+                        <li class="o-mega-menu__content-item o-mega-menu__content-2-item o-mega-menu__content-item--has-icon o-mega-menu__content-2-item--has-icon">
+                            <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+                                href="/data-research/financial-well-being-survey-data/">
+                                <cfpb-icon name="favorite"></cfpb-icon>
+                                <span><span class="a-link__text">Help advance financial well-being</span></span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-1-item"
+    data-js-hook=behavior_flyout-menu>
+    <a aria-haspopup="menu" class="o-mega-menu__content-link o-mega-menu__content-1-link o-mega-menu__content-link--has-children o-mega-menu__content-1-link--has-children o-mega-menu__content-link--current o-mega-menu__content-1-link--current" data-js-hook="behavior_flyout-menu_trigger" href="#">
+<div aria-level="2" role="heading">
+        About Us
+        <span class="o-mega-menu__content-link-icon-post o-mega-menu__content-1-link-icon-post"><cfpb-icon name="right"></cfpb-icon></span>
+<span class="o-mega-menu__content-link-icon-closed o-mega-menu__content-1-link-icon-closed"><cfpb-icon name="down"></cfpb-icon></span>
+<span class="o-mega-menu__content-link-icon-open o-mega-menu__content-1-link-icon-open"><cfpb-icon name="up"></cfpb-icon></span>
+</div>
+</a>
+<div class="o-mega-menu__content o-mega-menu__content-2"
+     aria-label="Main menu submenu"
+     role="navigation"
+     data-js-hook="behavior_flyout-menu_content">
+    <button class="o-mega-menu__content-alt-trigger o-mega-menu__content-2-alt-trigger"
+            data-js-hook="behavior_flyout-menu_trigger">
+        <cfpb-icon name="left"></cfpb-icon>
+        Back
+    </button>
+    <div class="o-mega-menu__content-wrapper o-mega-menu__content-2-wrapper">
+        <div class="o-mega-menu__content-lists o-mega-menu__content-2-lists">
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+            <ul
+                aria-label="About Us"
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/about-us/"
+       >
+        About Us
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link o-mega-menu__content-link--current o-mega-menu__content-2-link--current"
+       href="/activity-log/"
+       >
+        Recent Updates
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/about-us/careers/"
+       >
+        Careers
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/rules-policy/advisory-committees/"
+       >
+        Advisory Committees
+    </a>
+</li>
+            </ul>
+        </div>
+    </div>
+    <div class="o-mega-menu__content-list-group o-mega-menu__content-2-list-group">
+        <div class="o-mega-menu__content-list o-mega-menu__content-2-list">
+            <ul
+                aria-label="About Us"
+                >
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/about-us/newsroom/"
+       >
+        Newsroom
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/about-us/contact-us/"
+       >
+        Contact Us
+    </a>
+</li>
+<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
+    >
+    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
+       href="/about-us/events/"
+       >
+        Events
+    </a>
+</li>
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</li>
+            </ul>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="m-global-eyebrow
+                m-global-eyebrow--list">
+        <div class="wrapper
+                    ">
+            <div class="m-global-eyebrow__actions">
+                <span class="m-global-eyebrow__phone">
+                    <a href="tel:+1-855-411-2372">(855) 411-2372</a>
+                </span>
+            </div>
+        </div>
+    </div>
+</div>
+</nav>
+        </div>
+    </div>
+</header>
+    <main class="u-layout-grid "
+          id="main"
+          >
+        <div class="u-layout-grid__wrapper">
+                <div class="u-layout-grid__main ">
+    <div class="block block--flush-top">
+        <h1>Recent updates</h1>
+        <p class="lead-paragraph">
+            Find the latest CFPB activities and publications here. Use the filters
+            below to browse by date, specific topics, or types of posts.
+        </p>
+    </div>
+            <div class="block block--flush-top">
+<div id="o-filterable-list-controls" class="o-filterable-list-controls">
+<div class="o-expandable
+            o-expandable--background
+            o-expandable--border
+            "
+     id="filter-posts-1"
+      >
+    <button class="o-expandable__header" type="button">
+        <span class="o-expandable__label"
+              >
+            Filter posts
+        </span>
+        <span class="o-expandable__cues">
+            <span class="o-expandable__cue-open" role="img" aria-label="Show">
+                <cfpb-icon name="plus-round"></cfpb-icon>
+            </span>
+            <span class="o-expandable__cue-close" role="img" aria-label="Hide">
+                <cfpb-icon name="minus-round"></cfpb-icon>
+            </span>
+        </span>
+    </button>
+    <div class="o-expandable__content"
+          >
+    <form method="get" action=".">
+        <div class="content-l">
+        <div class="content-l__col
+                    content-l__col-1">
+            <div class="o-form__group">
+                <div class="m-form-field">
+                    <label class="a-label a-label--heading"
+                           for="o-filterable-list-controls_title">
+                        Search by keyword(s)
+                    </label>
+                    <input type="text" name="title" id="o-filterable-list-controls_title" class="a-text-input a-text-input--full" maxlength="250">
+                </div>
+            </div>
+        </div>
+        <div class="content-l__col
+                    content-l__col-1-3">
+            <div class="o-form__group">
+                <div class="m-form-field">
+                    <label class="a-label a-label--heading"
+                           for="o-filterable-list-controls_categories"
+                           data-cy="categories-heading">
+                        Category
+                    </label>
+                    <select name="categories"
+                            id="o-filterable-list-controls_categories"
+                            class="o-multiselect"
+                            data-placeholder="Search for categories"
+                            multiple>
+                        <option value="blog"
+                                >
+                            Blog
+                        </option>
+                        <option value="letter"
+                                >
+                            Letter
+                        </option>
+                        <option value="research-publication"
+                                >
+                            Office of Research Publication
+                        </option>
+                        <option value="op-ed"
+                                >
+                            Op-ed
+                        </option>
+                        <option value="press-release"
+                                >
+                            Press release
+                        </option>
+                        <option value="research-reports"
+                                >
+                            Report
+                        </option>
+                        <option value="speech"
+                                >
+                            Speech
+                        </option>
+                        <option value="testimony"
+                                >
+                            Testimony
+                        </option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    <div class="content-l__col
+                content-l__col-1-3">
+        <div class="o-form__group">
+            <div class="m-form-field">
+                <label class="a-label a-label--heading"
+                        for="o-filterable-list-controls-topics">
+                    Topics
+                </label>
+                <select name="topics" id="o-filterable-list-controls-topics" class="o-multiselect" data-placeholder="Search for topics" multiple>
+  <option value="academic-research-council">Academic Research Council</option>
+  <option value="access-to-credit">Access to credit</option>
+  <option value="add-on-products">Add-on products</option>
+  <option value="advanced-technology">Advanced technology</option>
+  <option value="appraisals">Appraisals</option>
+  <option value="arbitration">Arbitration</option>
+  <option value="auto-loans">Auto loans</option>
+  <option value="banking">Banking</option>
+  <option value="behavioral-economics">Behavioral economics</option>
+  <option value="business-loans">Business loans</option>
+  <option value="call-for-evidence">Call for evidence</option>
+  <option value="cfpb-milestones">CFPB milestones</option>
+  <option value="cfpb-ombudsman">CFPB Ombudsman</option>
+  <option value="checking-account">Checking account</option>
+  <option value="civil-penalty-fund">Civil Penalty Fund</option>
+  <option value="community-bank-advisory-council">Community Bank Advisory Council</option>
+  <option value="community-banks">Community banks</option>
+  <option value="competition">Competition</option>
+  <option value="complaints">complaints</option>
+  <option value="compliance">Compliance</option>
+  <option value="consumer-advisory-board">Consumer Advisory Board</option>
+  <option value="consumer-complaints">Consumer complaints</option>
+  <option value="consumer-financial-protection-bureau">Consumer Financial Protection Bureau</option>
+  <option value="coronavirus">Coronavirus</option>
+  <option value="credit-card-act">Credit CARD Act</option>
+  <option value="credit-cards">Credit cards</option>
+  <option value="credit-reporting">Credit reporting</option>
+  <option value="credit-reports-and-scores">Credit reports and scores</option>
+  <option value="credit-union-advisory-council">Credit Union Advisory Council</option>
+  <option value="credit-unions">Credit unions</option>
+  <option value="data">Data</option>
+  <option value="debit-cards">Debit cards</option>
+  <option value="debt-collection">Debt collection</option>
+  <option value="deceptive-practices">Deceptive practices</option>
+  <option value="disasters-and-emergencies">Disasters and emergencies</option>
+  <option value="discrimination">Discrimination</option>
+  <option value="diversity-and-inclusion">Diversity and inclusion</option>
+  <option value="ecoa">ECOA</option>
+  <option value="electronic-payments">Electronic payments</option>
+  <option value="enforcement">Enforcement</option>
+  <option value="equal-credit-opportunity-act">Equal Credit Opportunity Act</option>
+  <option value="equity">Equity</option>
+  <option value="everyone-has-a-story">Everyone has a story</option>
+  <option value="fair-credit-reporting-act">Fair Credit Reporting Act</option>
+  <option value="fair-debt-collection-practices-act">Fair Debt Collection Practices Act</option>
+  <option value="fair-lending">Fair lending</option>
+  <option value="fcra">FCRA</option>
+  <option value="federal-trade-commission">Federal Trade Commission</option>
+  <option value="ffiec">FFIEC</option>
+  <option value="financial-coaching">Financial coaching</option>
+  <option value="financial-education">Financial education</option>
+  <option value="financial-literacy-annual-report">Financial Literacy Annual Report</option>
+  <option value="financial-service-providers">Financial service providers</option>
+  <option value="financial-well-being">Financial well-being</option>
+  <option value="financial-wellness-in-workplace">Financial wellness in the workplace</option>
+  <option value="foia">FOIA</option>
+  <option value="foreclosure">Foreclosure</option>
+  <option value="hmda">HMDA</option>
+  <option value="hmda-reporting">HMDA reporting</option>
+  <option value="homebuying">Homebuying</option>
+  <option value="home-mortgage-disclosure-act">Home Mortgage Disclosure Act</option>
+  <option value="housing-counselor">Housing counselor</option>
+  <option value="identity-theft-fraud">Identity theft and fraud</option>
+  <option value="innovation">Innovation</option>
+  <option value="junk-fees">Junk fees</option>
+  <option value="making-ends-meet">Making Ends Meet</option>
+  <option value="medical-debt">Medical debt</option>
+  <option value="military-lending-act">Military Lending Act</option>
+  <option value="mobile-financial-services">Mobile financial services</option>
+  <option value="money-transfers">Money transfers</option>
+  <option value="mortgage">mortgage</option>
+  <option value="mortgage-closing">Mortgage closing</option>
+  <option value="mortgage-origination">Mortgage origination</option>
+  <option value="mortgages">Mortgages</option>
+  <option value="mortgage-servicing">Mortgage servicing</option>
+  <option value="native-communities">Native communities</option>
+  <option value="office-of-research">Office of Research</option>
+  <option value="office-of-research-publication">Office of Research Publication</option>
+  <option value="older-americans">Older Americans</option>
+  <option value="ombudsman">Ombudsman</option>
+  <option value="open-government">Open government</option>
+  <option value="overdraft">Overdraft</option>
+  <option value="parents">Parents</option>
+  <option value="partnerships">Partnerships</option>
+  <option value="payday-loans">Payday loans</option>
+  <option value="people-with-disabilities">People with disabilities</option>
+  <option value="personnel">Personnel</option>
+  <option value="prepaid-cards">Prepaid cards</option>
+  <option value="privacy">Privacy</option>
+  <option value="private-education-loan-ombudsman">Private Education Loan Ombudsman</option>
+  <option value="procurement">Procurement</option>
+  <option value="project-catalyst">Project Catalyst</option>
+  <option value="public-service-loan-forgiveness">Public service loan forgiveness</option>
+  <option value="real-estate-economics">Real estate economics</option>
+  <option value="real-estate-settlement-procedures-act">Real Estate Settlement Procedures Act (RESPA)</option>
+  <option value="redlining">Redlining</option>
+  <option value="regulation-b">Regulation B</option>
+  <option value="regulation-c">Regulation C</option>
+  <option value="regulation-e">Regulation E</option>
+  <option value="regulation-m">Regulation M</option>
+  <option value="regulation-n">Regulation N</option>
+  <option value="regulation-o">Regulation O</option>
+  <option value="regulation-p">Regulation P</option>
+  <option value="regulation-v">Regulation V</option>
+  <option value="regulation-x">Regulation X</option>
+  <option value="remittances">Remittances</option>
+  <option value="renters">Renters</option>
+  <option value="reports-and-documents">Reports and documents</option>
+  <option value="research">Research</option>
+  <option value="retirement">Retirement</option>
+  <option value="reverse-mortgages">Reverse mortgages</option>
+  <option value="rulemaking">Rulemaking</option>
+  <option value="saving">Saving</option>
+  <option value="sbrefa">SBREFA</option>
+  <option value="servicemember-civil-relief-act">Servicemember Civil Relief Act</option>
+  <option value="servicemembers">Servicemembers</option>
+  <option value="small-business-lending">Small business lending</option>
+  <option value="small-dollar-lending">Small dollar lending</option>
+  <option value="student-loans">Student loans</option>
+  <option value="students">Students</option>
+  <option value="supervision">Supervision</option>
+  <option value="survey-methodology">Survey methodology</option>
+  <option value="tenant-screening">Tenant screening</option>
+  <option value="truth-in-lending-act">Truth in Lending Act (TILA)</option>
+  <option value="udaaps">UDAAPs</option>
+  <option value="virtual-currency">Virtual currency</option>
+  <option value="your-money-your-goals">Your Money Your Goals</option>
+  <option value="youth">Youth</option>
+  <option value="youth-employment">Youth employment</option>
+</select>
+            </div>
+        </div>
+    </div>
+    <div class="content-l__col
+                content-l__col-1-3">
+        <div class="o-form__group">
+            <div class="m-form-field">
+                <label class="a-label a-label--heading"
+                        for="o-filterable-list-controls-language">
+                    Language
+                </label>
+                <select name="language" id="o-filterable-list-controls-language" class="o-multiselect" data-placeholder="Search for language" multiple>
+  <option value="en">English</option>
+</select>
+            </div>
+        </div>
+    </div>
+        <div class="content-l__col
+                    content-l__col-1">
+            <div class="content-l">
+                <div class="content-l__col
+                            content-l__col-2-3">
+                    <div class="o-form__group">
+                        <fieldset class="o-form__fieldset">
+                            <legend class="h4">
+                                Date range
+                            </legend>
+                            <div class="content-l">
+                                <div class="content-l__col
+                                            content-l__col-1-2">
+                                    <div class="m-form-field">
+                                        <label class="a-label a-label--heading"
+                                                for="o-filterable-list-controls_from-date">
+                                            From:
+                                        </label>
+                                        <input type="date" name="from_date" class="a-text-input a-text-input--full" placeholder="mm/dd/yyyy" data-type="date" id="o-filterable-list-controls_from-date">
+                                    </div>
+                                </div>
+                                <div class="content-l__col
+                                            content-l__col-1-2">
+                                    <div class="m-form-field">
+                                        <label class="a-label a-label--heading"
+                                                for="o-filterable-list-controls_to-date">
+                                            To:
+                                        </label>
+                                        <input type="date" name="to_date" class="a-text-input a-text-input--full" placeholder="mm/dd/yyyy" data-type="date" id="o-filterable-list-controls_to-date">
+                                    </div>
+                                </div>
+                            </div>
+                        </fieldset>
+                    </div>
+                </div>
+            </div>
+        </div>
+            <div class="content-l__col
+                        content-l__col-1">
+                <div class="m-btn-group">
+                    <button class="a-btn" type="submit">
+                        Apply filters
+                    </button>
+                    <a class="a-btn a-btn--link a-btn--warning"
+                    href="/activity-log/">
+                        Clear filters
+                    </a>
+                </div>
+            </div>
+        </div>
+    </form>
+    </div>
+</div>
+</div>
+            </div>
+    <div class="block">
+<div class="o-filterable-list-results">
+        <div class="block
+                    block--padded
+                    block--sub
+                    u-hidden"
+             data-cy="filterable-list-notification">
+  <div class="m-notification m-notification--success m-notification--visible">
+      <cfpb-icon name="approved-round"></cfpb-icon>
+      <div class="m-notification__content"
+          >
+          <div class="m-notification__message">3955 filtered results</div>
+      </div>
+  </div>
+        </div>
+            <section class="block
+                            block--sub"
+                     data-cy="filterable-list-results">
+    <table class="u-w100pct">
+        <tbody>
+            <tr class="u-visually-hidden">
+                <th>
+                    Category
+                </th>
+                <th>
+                    Title
+                </th>
+                <th>
+                    Date published
+                </th>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/2022-financial-literacy-annual-report/">
+                        <span class="h4 u-mb0">2022 Financial Literacy Annual Report</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-15T00:00:00">MAR 15, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-launches-inquiry-into-the-business-practices-of-data-brokers/">
+                        <span class="h4 u-mb0">CFPB Launches Inquiry Into the Business Practices of Data Brokers</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-15T00:00:00">MAR 15, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/bringing-tech-enforcers-together-to-protect-consumers/">
+                        <span class="h4 u-mb0">Bringing tech enforcers together to protect consumers</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-14T00:00:00">MAR 14, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/protecting-homeowners-from-discriminatory-home-appraisals/">
+                        <span class="h4 u-mb0">Protecting homeowners from discriminatory home appraisals</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-13T00:00:00">MAR 13, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/cfpb-starting-mandated-review-of-mortgage-loan-originator-rules/">
+                        <span class="h4 u-mb0">CFPB starting mandated review of mortgage loan originator rules</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-10T00:00:00">MAR 10, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/supervisory-highlights-junk-fees-special-edition-issue-29-winter-2023/">
+                        <span class="h4 u-mb0">Supervisory Highlights Junk Fees Special Edition, Issue 29, Winter 2023</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-08T00:00:00">MAR 08, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-uncovers-illegal-junk-fees-on-bank-accounts-mortgages-and-student-and-auto-loans/">
+                        <span class="h4 u-mb0">CFPB Uncovers Illegal Junk Fees on Bank Accounts, Mortgages, and Student and Auto Loans</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-08T00:00:00">MAR 08, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-and-nlrb-announce-information-sharing-agreement-to-protect-american-consumers-and-workers-from-illegal-practices/">
+                        <span class="h4 u-mb0">CFPB and NLRB Announce Information Sharing Agreement to Protect American Consumers and Workers from Illegal Practices</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-07T00:00:00">MAR 07, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=speech" class="h4">
+       <cfpb-icon name="microphone"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Speech
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/deputy-director-martinezs-prepared-remarks-at-the-consumer-law-scholars-conference/">
+                        <span class="h4 u-mb0">Deputy Director Martinez’s Prepared Remarks at the Consumer Law Scholars Conference</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-03T00:00:00">MAR 03, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-publication" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Office of Research Publication
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/report-on-the-home-mortgage-disclosure-act-rule-voluntary-review/">
+                        <span class="h4 u-mb0">Report on the Home Mortgage Disclosure Act Rule Voluntary Review</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-03T00:00:00">MAR 03, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-publishes-new-findings-on-financial-profiles-of-buy-now-pay-later-borrowers/">
+                        <span class="h4 u-mb0">CFPB Publishes New Findings on Financial Profiles of Buy Now, Pay Later Borrowers</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-02T00:00:00">MAR 02, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-publication" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Office of Research Publication
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/consumer-use-of-buy-now-pay-later-insights-from-the-cfpb-making-ends-meet-survey/">
+                        <span class="h4 u-mb0">Consumer Use of Buy Now, Pay Later: Insights from the CFPB Making Ends Meet Survey</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-02T00:00:00">MAR 02, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/issue-spotlight-public-benefits-delivery-consumer-protection/">
+                        <span class="h4 u-mb0">Issue Spotlight: Public Benefits Delivery &amp; Consumer Protection</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-01T00:00:00">MAR 01, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/issue-spotlight-credit-card-rewards/">
+                        <span class="h4 u-mb0">Issue Spotlight: Public Benefits Delivery &amp; Consumer Protection</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-01T00:00:00">MAR 01, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/new-cfpb-issue-spotlight-examines-high-fees-that-chip-away-at-public-benefits/">
+                        <span class="h4 u-mb0">New CFPB Issue Spotlight Examines High Fees that Chip Away at Public Benefits</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-01T00:00:00">MAR 01, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-announces-appointments-of-new-advisory-committee-members/">
+                        <span class="h4 u-mb0">CFPB Announces Appointments of New Advisory Committee Members</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-03-01T00:00:00">MAR 01, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/tell-us-about-your-experiences-with-rental-background-checks-and-fees/">
+                        <span class="h4 u-mb0">Tell us about your experiences with rental background checks and fees</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-28T00:00:00">FEB 28, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/new-proposal-for-alternative-mortgage-disclosures-for-construction-loans/">
+                        <span class="h4 u-mb0">Seeking public input: new proposal for alternative mortgage disclosures for construction loans</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-27T00:00:00">FEB 27, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-shuts-down-mortgage-loan-business-of-rmk-financial-for-repeat-offenses-against-military-families/">
+                        <span class="h4 u-mb0">CFPB Shuts Down Mortgage Loan Business of RMK Financial for Repeat Offenses Against Military Families</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-27T00:00:00">FEB 27, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/cfpb-finalizes-update-to-administrative-enforcement-proceedings/">
+                        <span class="h4 u-mb0">CFPB finalizes update to administrative enforcement proceedings</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-24T00:00:00">FEB 24, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-orders-titlemax-to-pay-a-10-million-penalty-for-unlawful-title-loans-and-overcharging-military-families/">
+                        <span class="h4 u-mb0">CFPB Orders TitleMax to Pay a $10 Million Penalty for Unlawful Title Loans and Overcharging Military Families</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-23T00:00:00">FEB 23, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/our-auto-finance-data-pilot/">
+                        <span class="h4 u-mb0">Our auto finance data pilot</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-23T00:00:00">FEB 23, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/gao-ig-act-reporting-2023/">
+                        <span class="h4 u-mb0">GAO-IG Act Reporting</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-17T00:00:00">FEB 17, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/why-the-largest-credit-card-companies-are-suppressing-actual-payment-data-on-your-credit-report/">
+                        <span class="h4 u-mb0">Why the largest credit card companies are suppressing actual payment data on your credit report</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-16T00:00:00">FEB 16, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/coaches-consultants-advertise-ability-to-assist-with-va-benefits-claim-but-may-not-be-accredited/">
+                        <span class="h4 u-mb0">WARNO: They call themselves “coaches” or “consultants” and advertise their ability to assist you with your VA benefits claim but may not be accredited to practice before the VA</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-15T00:00:00">FEB 15, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/market-snapshot-trends-in-third-party-debt-collections-tradelines-reporting/">
+                        <span class="h4 u-mb0">Market Snapshot: Trends in Third-Party Debt Collections Tradelines Reporting</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-14T00:00:00">FEB 14, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/appraisal-standards-must-include-federal-prohibitions-against-discrimination/">
+                        <span class="h4 u-mb0">Appraisal standards must include federal prohibitions against discrimination</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-14T00:00:00">FEB 14, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/strengthening-information-accessibility-for-consumers-limited-english-proficiency/">
+                        <span class="h4 u-mb0">Strengthening information accessibility for consumers with limited English proficiency</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-14T00:00:00">FEB 14, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-finds-one-third-decline-in-collections-items-on-consumer-credit-reports/">
+                        <span class="h4 u-mb0">CFPB Finds One-Third Decline in Collections Items on Consumer Credit Reports</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-14T00:00:00">FEB 14, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/debt-collectors-re-evaluate-medical-debt-furnishing-in-light-of-data-integrity-issues/">
+                        <span class="h4 u-mb0">Debt collectors re-evaluate medical debt furnishing in light of data integrity issues</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-14T00:00:00">FEB 14, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/our-agency-wide-effort-to-listen-to-the-people-we-serve/">
+                        <span class="h4 u-mb0">Our agency-wide effort to listen to the people we serve</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-08T00:00:00">FEB 08, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-issues-guidance-to-protect-mortgage-borrowers-from-pay-to-play-digital-comparison-shopping-platforms/">
+                        <span class="h4 u-mb0">CFPB Issues Guidance to Protect Mortgage Borrowers from Pay-to-Play Digital Comparison-Shopping Platforms</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-07T00:00:00">FEB 07, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=directors-statement" class="h4">
+       <cfpb-icon name="open-quote"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Director's statement
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/statement-of-cfpb-director-rohit-chopra-on-mortgage-comparison-shopping-in-a-time-of-higher-interest-rates/">
+                        <span class="h4 u-mb0">Statement of CFPB Director Rohit Chopra on Mortgage Comparison Shopping in a Time of Higher Interest Rates</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-07T00:00:00">FEB 07, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/banks-overdraft-nsf-fee-revenue-declines-significantly-compared-to-pre-pandemic-levels/">
+                        <span class="h4 u-mb0">Banks’ overdraft/NSF fee revenue declines significantly compared to pre-pandemic levels</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-07T00:00:00">FEB 07, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-proposes-rule-to-rein-in-excessive-credit-card-late-fees/">
+                        <span class="h4 u-mb0">CFPB Proposes Rule to Rein in Excessive Credit Card Late Fees</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-01T00:00:00">FEB 01, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=directors-statement" class="h4">
+       <cfpb-icon name="open-quote"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Director's statement
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/director-chopras-remarks-on-press-call-for-credit-card-late-fees-nprm/">
+                        <span class="h4 u-mb0">Director Chopra’s Remarks on Press Call for Credit Card Late Fees NPRM</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-02-01T00:00:00">FEB 01, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/office-of-research-blog-credit-score-transitions-during-the-covid-19-pandemic/">
+                        <span class="h4 u-mb0">Office of Research blog: Credit score transitions during the COVID-19 pandemic</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-25T00:00:00">JAN 25, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-seeks-public-input-on-consumer-credit-card-market/">
+                        <span class="h4 u-mb0">CFPB Seeks Public Input on Consumer Credit Card Market</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-24T00:00:00">JAN 24, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/for-many-struggling-mortgage-borrowers-with-home-equity-selling-their-home-could-be-an-alternative-to-foreclosure/">
+                        <span class="h4 u-mb0">For many struggling mortgage borrowers with home equity, selling their home could be an alternative to foreclosure</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-20T00:00:00">JAN 20, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-issues-guidance-to-root-out-tactics-which-charge-people-fees-for-subscriptions-they-dont-want/">
+                        <span class="h4 u-mb0">CFPB Issues Guidance to Root Out Tactics Which Charge People Fees for Subscriptions They Don’t Want</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-19T00:00:00">JAN 19, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/cfpb-releases-updates-to-mortgage-servicing-exam-procedures/">
+                        <span class="h4 u-mb0">CFPB releases updates to mortgage servicing exam procedures</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-18T00:00:00">JAN 18, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/whats-ahead-for-wells-fargo-and-its-customers/">
+                        <span class="h4 u-mb0">What’s ahead for Wells Fargo and its customers</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-17T00:00:00">JAN 17, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/servicemember-reports-about-identity-theft-are-increasing/">
+                        <span class="h4 u-mb0">Servicemember reports about identity theft are increasing</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-12T00:00:00">JAN 12, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=speech" class="h4">
+       <cfpb-icon name="microphone"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Speech
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/deputy-director-martinezs-prepared-remarks-at-the-national-fair-housing-alliance-event-previewing-our-america-lowballed/">
+                        <span class="h4 u-mb0">Deputy Director Martinez’s Prepared Remarks at the National Fair Housing Alliance Event Previewing “Our America: Lowballed”</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-12T00:00:00">JAN 12, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-takes-action-to-halt-debt-collection-mill-from-bombarding-consumers-with-junk-lawsuits/">
+                        <span class="h4 u-mb0">CFPB Takes Action to Halt Debt Collection Mill From Bombarding Consumers with Junk Lawsuits</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-11T00:00:00">JAN 11, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=directors-statement" class="h4">
+       <cfpb-icon name="open-quote"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Director's statement
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/statement-of-cfpb-director-rohit-chopra-on-proposed-registry-of-supervised-nonbanks-that-use-form-contracts-to-impose-terms-and-conditions-that-seek-to-waive-or-limit-consumer-legal-protections/">
+                        <span class="h4 u-mb0">Statement of CFPB Director Rohit Chopra on Proposed Registry of Supervised Nonbanks that Use Form Contracts to Impose Terms and Conditions that Seek to Waive or Limit Consumer Legal Protections</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-11T00:00:00">JAN 11, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-proposes-rule-to-establish-public-registry-of-terms-and-conditions-in-form-contracts-that-claim-to-waive-or-limit-consumer-rights-and-protections/">
+                        <span class="h4 u-mb0">CFPB Proposes Rule to Establish Public Registry of Terms and Conditions in Form Contracts That Claim to Waive or Limit Consumer Rights and Protections</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-11T00:00:00">JAN 11, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/protecting-peoples-access-to-their-money/">
+                        <span class="h4 u-mb0">Protecting people’s access to their money</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-10T00:00:00">JAN 10, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/what-new-supervised-institutions-need-to-know-about-working-with-the-cfpb/">
+                        <span class="h4 u-mb0">What new supervised institutions need to know about working with the CFPB</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-09T00:00:00">JAN 09, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/office-of-research-blog-even-as-rents-increase-fewer-people-are-buying/">
+                        <span class="h4 u-mb0">Office of Research Blog: Even as rents increase, fewer people are buying</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-04T00:00:00">JAN 04, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-and-new-york-attorney-general-sue-credit-acceptance-for-hiding-auto-loan-costs-setting-borrowers-up-to-fail/">
+                        <span class="h4 u-mb0">CFPB and New York Attorney General Sue Credit Acceptance for Hiding Auto Loan Costs, Setting Borrowers Up to Fail</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-04T00:00:00">JAN 04, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-issues-report-on-transunion-experian-and-equifax/">
+                        <span class="h4 u-mb0">CFPB Issues Report on TransUnion, Experian, and Equifax</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-03T00:00:00">JAN 03, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/annual-report-consumer-credit-reporting-complaints-analysis-of-complaint-responses-equifax-experian-transunion-2022/">
+                        <span class="h4 u-mb0">Annual report of consumer and credit reporting complaints: An analysis of complaint responses by Equifax, Experian, TransUnion</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2023-01-03T00:00:00">JAN 03, 2023</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-orders-servicio-uniteller-to-refund-fees-and-pay-penalty-for-failing-to-follow-remittance-rules/">
+                        <span class="h4 u-mb0">CFPB Orders Servicio UniTeller to Refund Fees and Pay Penalty for Failing to Follow Remittance Rules</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-22T00:00:00">DEC 22, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-publication" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Office of Research Publication
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/insights-from-making-ends-meet-survey-2022/">
+                        <span class="h4 u-mb0">Making Ends Meet in 2022: Insights from the CFPB Making Ends Meet survey</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-21T00:00:00">DEC 21, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/mortgage-financing-options-in-a-higher-interest-rate-environment/">
+                        <span class="h4 u-mb0">Mortgage financing options in a higher interest rate environment</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-21T00:00:00">DEC 21, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-report-finds-household-financial-health-is-declining-after-several-years-of-increased-savings/">
+                        <span class="h4 u-mb0">CFPB Report Finds Household Financial Health is Declining after Several Years of Increased Savings</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-21T00:00:00">DEC 21, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-orders-wells-fargo-to-pay-37-billion-for-widespread-mismanagement-of-auto-loans-mortgages-and-deposit-accounts/">
+                        <span class="h4 u-mb0">CFPB Orders Wells Fargo to Pay $3.7 Billion for Widespread Mismanagement of Auto Loans, Mortgages, and Deposit Accounts</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-20T00:00:00">DEC 20, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=speech" class="h4">
+       <cfpb-icon name="microphone"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Speech
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/prepared-remarks-of-cfpb-director-rohit-chopra-on-the-wells-fargo-law-enforcement-action/">
+                        <span class="h4 u-mb0">Prepared Remarks of CFPB Director Rohit Chopra on the Wells Fargo Law Enforcement Action</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-20T00:00:00">DEC 20, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/state-of-bureau-websites-digital-services-2022/">
+                        <span class="h4 u-mb0">State of Bureau Websites and Digital Services</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-20T00:00:00">DEC 20, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=directors-statement" class="h4">
+       <cfpb-icon name="open-quote"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Director's statement
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/statement-of-cfpb-director-rohit-chopra-on-the-2022-annual-report-of-the-financial-stability-oversight-council/">
+                        <span class="h4 u-mb0">Statement of CFPB Director Rohit Chopra on the 2022 Annual Report of the Financial Stability Oversight Council</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-16T00:00:00">DEC 16, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/consumers-harmed-by-prison-financial-services-company-jpay-to-receive-compensation/">
+                        <span class="h4 u-mb0">Consumers harmed by prison financial services company JPay to receive compensation</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-15T00:00:00">DEC 15, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=testimony" class="h4">
+       <cfpb-icon name="taxes"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Testimony
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/prepared-statement-of-director-chopra-before-house-committee-on-financial-services/">
+                        <span class="h4 u-mb0">Prepared Statement of Director Rohit Chopra before the House Committee on Financial Services</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-14T00:00:00">DEC 14, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=testimony" class="h4">
+       <cfpb-icon name="taxes"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Testimony
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/prepared-statement-of-director-chopra-before-senate-committee-on-banking-housing-urban-affairs/">
+                        <span class="h4 u-mb0">Prepared Statement of Director Rohit Chopra before the Senate Committee on Banking, Housing, and Urban Affairs</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-14T00:00:00">DEC 14, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-fhfa-publication-of-loan-level-data-for-public-use-collected-through-the-nsmo/">
+                        <span class="h4 u-mb0">CFPB &amp; FHFA news release announcing the publication of updated loan-level data for public use collected through the National Survey of Mortgage Originations</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-13T00:00:00">DEC 13, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/cfpb-to-issue-95-million-redress-to-consumers-harmed-by-premier-student-loan-center/">
+                        <span class="h4 u-mb0">CFPB to issue $95 million in redress to consumers harmed by Premier Student Loan Center</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-13T00:00:00">DEC 13, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=directors-statement" class="h4">
+       <cfpb-icon name="open-quote"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Director's statement
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/statement-of-director-chopra-notice-of-proposed-rulemaking-on-fdic-official-sign-and-false-advertising-rule/">
+                        <span class="h4 u-mb0">Statement of CFPB Director Rohit Chopra, Member, FDIC Board of Directors, Notice of Proposed Rulemaking on FDIC Official Sign and Advertising Rule and a Rule Relating to False Advertising, Misrepresentations, and Misuse of the FDIC’s Name and Logo</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-13T00:00:00">DEC 13, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=directors-statement" class="h4">
+       <cfpb-icon name="open-quote"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Director's statement
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/statement-of-cfpb-director-rohit-chopra-member-fdic-board-of-directors-regarding-the-living-wills-submitted-by-certain-large-foreign-and-domestic-firms/">
+                        <span class="h4 u-mb0">Statement of CFPB Director Rohit Chopra, Member, FDIC Board of Directors, Regarding the Living Wills Submitted by Certain Large Foreign and Domestic Firms</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-13T00:00:00">DEC 13, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/consumers-harmed-by-fraudulent-student-loan-debt-relief-services-will-receive-payments/">
+                        <span class="h4 u-mb0">Consumers harmed by fraudulent student loan debt-relief services will receive payments</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-12T00:00:00">DEC 12, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-proposes-registry-to-detect-repeat-offenders/">
+                        <span class="h4 u-mb0">CFPB Proposes Registry to Detect Repeat Offenders</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-12T00:00:00">DEC 12, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/help-caregivers-spot-illegal-nursing-home-debt-collection-tactics/">
+                        <span class="h4 u-mb0">You can help caregivers spot illegal nursing home debt collection tactics</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-09T00:00:00">DEC 09, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/evidence-of-servicemembers-usage-of-credit-protections-under-scra/">
+                        <span class="h4 u-mb0">Protecting Those Who Protect Us: Evidence of activated Guard and Reserve servicemembers’ usage of credit protections under the Servicemembers Civil Relief Act</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-07T00:00:00">DEC 07, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-finds-members-of-the-reserves-and-national-guard-paying-millions-of-dollars-in-extra-interest-each-year/">
+                        <span class="h4 u-mb0">CFPB Finds Members of the Reserves and National Guard Paying Millions of Dollars in Extra Interest Each Year</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-07T00:00:00">DEC 07, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/update-state-laws-on-lending-to-business/">
+                        <span class="h4 u-mb0">Update on state laws on lending to businesses</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-07T00:00:00">DEC 07, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-publication" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Office of Research Publication
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/consumer-savings-app-strategies-and-savings-outcomes/">
+                        <span class="h4 u-mb0">Consumer Savings App Strategies and Savings Outcomes</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-07T00:00:00">DEC 07, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/changes-to-hmda-closed-end-loan-reporting-threshold/">
+                        <span class="h4 u-mb0">Changes to HMDA’s closed-end loan reporting threshold</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-06T00:00:00">DEC 06, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/spring-2022-semi-annual-report-consumer-financial-protection-bureau/">
+                        <span class="h4 u-mb0">Spring 2022 Semi-Annual Report of the Bureau of Consumer Financial Protection</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-06T00:00:00">DEC 06, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/the-cfpb-ombudsmans-office-shares-its-fy2022-annual-report/">
+                        <span class="h4 u-mb0">The CFPB ombudsman’s office shares its FY2022 annual report</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-01T00:00:00">DEC 01, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-takes-19-million-action-against-loan-doctor-and-edgar-radjabli-for-offering-fake-high-yield-bank-accounts/">
+                        <span class="h4 u-mb0">CFPB Takes $19 Million Action Against Loan Doctor and Edgar Radjabli for Offering Fake High-Yield Bank Accounts</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-12-01T00:00:00">DEC 01, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/higher-interest-rates-leading-to-higher-debt-burdens-for-mortgage-borrowers/">
+                        <span class="h4 u-mb0">Office of Research blog: Higher interest rates leading to higher debt burdens for mortgage borrowers</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-30T00:00:00">NOV 30, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/protecting-borrowers-control-over-their-money/">
+                        <span class="h4 u-mb0">Protecting borrowers’ control over their money</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-30T00:00:00">NOV 30, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-and-new-york-attorney-general-take-action-against-companies-that-cheated-9-11-victims/">
+                        <span class="h4 u-mb0">CFPB and New York Attorney General Take Action Against Companies that Cheated 9/11 Victims</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-23T00:00:00">NOV 23, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/protecting-the-right-of-military-families-to-go-to-court/">
+                        <span class="h4 u-mb0">Protecting the right of military families to go to court</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-22T00:00:00">NOV 22, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=directors-statement" class="h4">
+       <cfpb-icon name="open-quote"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Director's statement
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/statement-of-cfpb-director-rohit-chopra-member-fdic-board-of-directors-on-the-living-wills-submitted-by-jpmorgan-chase-wells-fargo-bank-of-america-citigroup-goldman-sachs-morgan-stanley-state-street-and-bank-of-new-york-mellon/">
+                        <span class="h4 u-mb0">Statement of CFPB Director Rohit Chopra, Member, FDIC Board of Directors, on the Living Wills Submitted by JPMorgan Chase, Wells Fargo, Bank of America, Citigroup, Goldman Sachs, Morgan Stanley, State Street, and Bank of New York Mellon</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-22T00:00:00">NOV 22, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/using-cfpb-complaint-data-to-help-cities-and-counties-protect-the-public/">
+                        <span class="h4 u-mb0">Using CFPB complaint data to help cities and counties protect the public</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-18T00:00:00">NOV 18, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-takes-action-carrington-mortgage-cheating-homeowners-cares-act-rights/">
+                        <span class="h4 u-mb0">CFPB Takes Action Against Carrington Mortgage for Cheating Homeowners out of CARES Act Rights</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-17T00:00:00">NOV 17, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/enhancing-public-data-on-auto-lending/">
+                        <span class="h4 u-mb0">Enhancing public data on auto lending</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-17T00:00:00">NOV 17, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=speech" class="h4">
+       <cfpb-icon name="microphone"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Speech
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/director-chopras-prepared-remarks-to-the-financial-literacy-and-education-commission-2022-11/">
+                        <span class="h4 u-mb0">Director Chopra’s Prepared Remarks to the Financial Literacy and Education Commission</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-17T00:00:00">NOV 17, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-supervisory-examinations-find-credit-reporting-failures-surprise-junk-fees/">
+                        <span class="h4 u-mb0">CFPB Supervisory Examinations Find Credit Reporting Failures, Junk Fees, and Mishandling of COVID-19 Protections</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-16T00:00:00">NOV 16, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/financial-report-cfpb-fiscal-year-2022/">
+                        <span class="h4 u-mb0">CFPB financial report fiscal year 2022</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-15T00:00:00">NOV 15, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/consumer-snapshot-tenant-background-checks/">
+                        <span class="h4 u-mb0">Consumer Snapshot: Tenant Background Checks</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-15T00:00:00">NOV 15, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-reports-highlight-problems-with-tenant-background-checks/">
+                        <span class="h4 u-mb0">CFPB Reports Highlight Problems with Tenant Background Checks</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-15T00:00:00">NOV 15, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/tenant-background-checks-market-report/">
+                        <span class="h4 u-mb0">Tenant Background Checks Market Report</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-15T00:00:00">NOV 15, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=blog" class="h4">
+       <cfpb-icon name="speech-bubble"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Blog
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/blog/the-cfpb-finalizes-rule-to-increase-transparency-regarding-key-nonbank-supervision-tool/">
+                        <span class="h4 u-mb0">The CFPB finalizes rule to increase transparency regarding key nonbank supervision tool</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-10T00:00:00">NOV 10, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/complaint-bulletin-analysis-of-consumer-complaints-related-to-crypto-assets/">
+                        <span class="h4 u-mb0">Complaint Bulletin: An analysis of consumer complaints related to crypto-assets</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-10T00:00:00">NOV 10, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-issues-guidance-to-address-shoddy-investigation-practices-by-consumer-reporting-companies/">
+                        <span class="h4 u-mb0">CFPB Issues Guidance to Address Shoddy Investigation Practices by Consumer Reporting Companies</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-10T00:00:00">NOV 10, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=press-release" class="h4">
+       <cfpb-icon name="bullhorn"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Press release
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/cfpb-publishes-new-bulletin-analyzing-rise-in-crypto-asset-complaints/">
+                        <span class="h4 u-mb0">CFPB Publishes New Bulletin Analyzing Rise in Crypto-Asset Complaints</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-10T00:00:00">NOV 10, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=research-reports" class="h4">
+       <cfpb-icon name="chart"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Report
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <a href="/data-research/research-reports/supervisory-highlights-issue-28-fall-2022/">
+                        <span class="h4 u-mb0">Supervisory Highlights, Issue 28, Fall 2022</span>
+                    </a>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-09T00:00:00">NOV 09, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=speech" class="h4">
+       <cfpb-icon name="microphone"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Speech
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/statement-of-cfpb-director-chopra-at-fdic-systemic-resolution-advisory-committee/">
+                        <span class="h4 u-mb0">Statement of CFPB Director Rohit Chopra, Member, FDIC Board of Directors, at the FDIC Systemic Resolution Advisory Committee</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-09T00:00:00">NOV 09, 2022</time></span>
+                </td>
+            </tr>
+            <tr>
+                <td class="u-w20pct">
+        <a href="/activity-log/?categories=speech" class="h4">
+       <cfpb-icon name="microphone"></cfpb-icon><span class="u-visually-hidden">Category:</span>
+        Speech
+        </a>
+                </td>
+                <td class="u-w65pct">
+                    <div class="o-heading-archived">
+<div class="m-pill m-pill--archived">
+    Archived
+</div>
+                    <a href="/archive/newsroom/director-chopras-prepared-remarks-at-the-consumer-advisory-board-meeting/">
+                        <span class="h4 u-mb0">Director Chopra’s Prepared Remarks at the Consumer Advisory Board Meeting</span>
+                    </a>
+                    </div>
+                </td>
+                <td class="u-w15pct">
+                    <span class="datetime"><time datetime="2022-11-02T00:00:00">NOV 02, 2022</time></span>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+                    <div class="block block--flush-top block--flush-bottom block--padded-top">
+<nav class="m-pagination"
+         role="navigation"
+         aria-label="Pagination">
+        <a class="a-btn
+                  m-pagination__btn-prev"
+           href="?page=6"><cfpb-icon name="left"></cfpb-icon><span>Previous</span>
+        </a>
+        <form class="m-pagination__form" action="">
+            <label class="m-pagination__label">
+                Page
+                <span class="u-visually-hidden">
+                    7 out of 40 total pages
+                </span>
+                <input id="m-pagination__current-page-0"
+                       class="m-pagination__current-page"
+                       name="page"
+                       type="number"
+                       min="1"
+                       max="40"
+                       pattern="[0-9]*"
+                       inputmode="numeric"
+                       value="7"> of 40</label>
+            <button class="a-btn
+                           a-btn--link
+                           m-pagination__btn-submit"
+                    type="submit">
+                Go
+            </button>
+        </form>
+        <a class="a-btn m-pagination__btn-next" href="?page=8"><span>Next</span><cfpb-icon name="right"></cfpb-icon></a>
+    </nav>
+                    </div>
+            </section>
+</div>
+    </div>
+<div class="block u-screen-only">
+    <p><hr></p>
+    <p>Page last modified <span class="datetime"><time datetime="2023-04-24T10:59:19-0400">Apr. 24, 2023</time>
+    <span>@</span>
+    <time datetime="2023-04-24T10:59:19-0400">
+        10:59 AM EDT
+    </time></span></p>
+ </div>
+                </div>
+        </div>
+    </main>
+<footer class="o-footer">
+    <div class="wrapper wrapper--match-content">
+        <div class="o-footer__pre">
+            <div class="u-show-on-mobile">
+                <a class="a-btn a-btn--secondary a-btn--full-on-xs u-mb45" data-cy="btn-back-to-top" data-gtm_ignore="true" data-js-hook="behavior_return-to-top" href="#">
+<span>Back to top</span> <cfpb-icon name="arrow-up"></cfpb-icon>
+</a>
+            </div>
+            <cfpb-list horizontal gap="wide" color-theme="dark">
+                <cfpb-link no-underline="" size="h4">
+<a href="/about-us/">
+                        About Us
+                    </a>
+</cfpb-link>
+                <cfpb-link no-underline="" size="h4">
+<a href="/about-us/contact-us/">
+                        Contact Us
+                    </a>
+</cfpb-link>
+                <cfpb-link no-underline="" size="h4">
+<a href="/about-us/careers/">
+                        Careers
+                    </a>
+</cfpb-link>
+                <cfpb-link no-underline="" size="h4">
+<a href="/about-us/events/">
+                        Events
+                    </a>
+</cfpb-link>
+                <cfpb-link no-underline="" size="h4">
+<a href="/enforcement/information-industry-whistleblowers/">
+                        Industry Whistleblowers
+                    </a>
+</cfpb-link>
+                <cfpb-link no-underline="" size="h4">
+<a href="/cfpb-ombudsman/">
+                        CFPB Ombudsman
+                    </a>
+</cfpb-link>
+            </cfpb-list>
+            <div class="block
+                        block--flush-top
+                        block--flush-bottom
+                        block--padded-top">
+<div class="m-social-media
+            m-social-media--follow">
+    <ul class="m-list
+               m-list--unstyled
+               m-list--horizontal
+               m-social-media__icons">
+                <li class="m-list__item">
+                    <a aria-label="Visit us on Facebook" class="m-social-media__icon" href="https://www.facebook.com/CFPB">
+<cfpb-icon name="facebook-square"></cfpb-icon>
+</a>
+                </li>
+                <li class="m-list__item">
+                    <a aria-label="Visit us on X" class="m-social-media__icon" href="https://x.com/CFPB">
+<cfpb-icon name="x-square"></cfpb-icon>
+</a>
+                </li>
+                <li class="m-list__item">
+                    <a aria-label="Visit us on LinkedIn" class="m-social-media__icon" href="https://www.linkedin.com/company/consumer-financial-protection-bureau">
+<cfpb-icon name="linkedin-square"></cfpb-icon>
+</a>
+                </li>
+                <li class="m-list__item">
+                    <a aria-label="Visit us on YouTube" class="m-social-media__icon" href="https://www.youtube.com/user/cfpbvideo">
+<cfpb-icon name="youtube-square"></cfpb-icon>
+</a>
+                </li>
+                <li class="m-list__item">
+                    <a aria-label="Visit us on Flickr" class="m-social-media__icon" href="https://www.flickr.com/photos/cfpbphotos">
+<cfpb-icon name="flickr-square"></cfpb-icon>
+</a>
+                </li>
+    </ul>
+</div>
+            </div>
+        </div>
+        <div class="o-footer-middle-left">
+            <cfpb-list color-theme="dark">
+                <cfpb-link>
+<a href="/foia-requests/">
+                        FOIA
+                    </a>
+</cfpb-link>
+                <cfpb-link>
+<a href="/privacy/website-privacy-policy/">
+                        Website Privacy Policy &amp; Legal Notices
+                    </a>
+</cfpb-link>
+                <cfpb-link>
+<a href="/accessibility/">
+                        Accessibility
+                    </a>
+</cfpb-link>
+                <cfpb-link>
+<a href="/office-civil-rights/no-fear-act-cummings-act/">
+                        No FEAR Act &amp; Cummings Act
+                    </a>
+</cfpb-link>
+            </cfpb-list>
+        </div>
+        <div class="o-footer-middle-right">
+            <cfpb-list color-theme="dark">
+                <cfpb-link link-variant="external" no-top-border="">
+<a href="https://www.usa.gov/">
+                        USA.gov
+                    </a>
+</cfpb-link>
+                <cfpb-link link-variant="external">
+<a href="https://oig.federalreserve.gov/">
+                        Office of Inspector General
+                    </a>
+</cfpb-link>
+                <cfpb-link link-variant="external">
+<a href="https://archive-it.org/organizations/2800">
+                        Public Archive
+                    </a>
+</cfpb-link>
+            </cfpb-list>
+        </div>
+        <div class="o-footer-post">
+<cfpb-tagline islarge
+  aria-label="Official website of the United States government">
+  An official website of the
+  <span class="u-nowrap">United States government</span>
+</cfpb-tagline>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
