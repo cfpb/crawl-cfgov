@@ -437,9 +437,9 @@
 <li class="o-mega-menu__content-item o-mega-menu__content-2-item"
     >
     <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/regulations/"
+       href="/rules-policy/regulatory-agenda/"
        >
-        Interactive Regulations
+        Regulatory Agenda
     </a>
 </li>
             </ul>
@@ -466,14 +466,6 @@
         Notices and Opportunities to Comment
     </a>
 </li>
-<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
-    >
-    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/regulatory-agenda/"
-       >
-        Regulatory Agenda
-    </a>
-</li>
             </ul>
         </div>
     </div>
@@ -488,14 +480,6 @@
        href="/rules-policy/competition-innovation/"
        >
         Competition and Innovation
-    </a>
-</li>
-<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
-    >
-    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/advisory-committees/"
-       >
-        Advisory Committees
     </a>
 </li>
             </ul>
@@ -1146,8 +1130,10 @@
   <option value="junk-fees">Junk fees</option>
   <option value="medical-debt">Medical debt</option>
   <option value="military-lending-act">Military Lending Act</option>
+  <option value="mobile-financial-services">Mobile financial services</option>
   <option value="money-transfers">Money transfers</option>
   <option value="mortgage-closing">Mortgage closing</option>
+  <option value="mortgage-origination">Mortgage origination</option>
   <option value="mortgages">Mortgages</option>
   <option value="mortgage-servicing">Mortgage servicing</option>
   <option value="native-communities">Native communities</option>
@@ -1177,6 +1163,7 @@
   <option value="rulemaking">Rulemaking</option>
   <option value="saving">Saving</option>
   <option value="sbrefa">SBREFA</option>
+  <option value="servicemember-civil-relief-act">Servicemember Civil Relief Act</option>
   <option value="servicemembers">Servicemembers</option>
   <option value="small-dollar-lending">Small dollar lending</option>
   <option value="student-loans">Student loans</option>

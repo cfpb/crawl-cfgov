@@ -438,9 +438,9 @@
 <li class="o-mega-menu__content-item o-mega-menu__content-2-item"
     >
     <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/regulations/"
+       href="/rules-policy/regulatory-agenda/"
        >
-        Interactive Regulations
+        Regulatory Agenda
     </a>
 </li>
             </ul>
@@ -467,14 +467,6 @@
         Notices and Opportunities to Comment
     </a>
 </li>
-<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
-    >
-    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/regulatory-agenda/"
-       >
-        Regulatory Agenda
-    </a>
-</li>
             </ul>
         </div>
     </div>
@@ -489,14 +481,6 @@
        href="/rules-policy/competition-innovation/"
        >
         Competition and Innovation
-    </a>
-</li>
-<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
-    >
-    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/advisory-committees/"
-       >
-        Advisory Committees
     </a>
 </li>
             </ul>
@@ -1104,11 +1088,17 @@
   <option value="cfpb-research-conference">CFPB Research Conference</option>
   <option value="community-bank-advisory-council">Community Bank Advisory Council</option>
   <option value="consumer-advisory-board">Consumer Advisory Board</option>
+  <option value="consumer-complaints">Consumer complaints</option>
+  <option value="consumer-financial-protection-bureau">Consumer Financial Protection Bureau</option>
+  <option value="credit-cards">Credit cards</option>
   <option value="credit-union-advisory-council">Credit Union Advisory Council</option>
   <option value="credit-unions">Credit unions</option>
   <option value="data">Data</option>
   <option value="debt-collection">Debt collection</option>
+  <option value="deceptive-practices">Deceptive practices</option>
+  <option value="disasters-and-emergencies">Disasters and emergencies</option>
   <option value="enforcement">Enforcement</option>
+  <option value="equal-credit-opportunity-act">Equal Credit Opportunity Act</option>
   <option value="fair-lending">Fair lending</option>
   <option value="financial-education">Financial education</option>
   <option value="financial-service-providers">Financial service providers</option>
@@ -1119,16 +1109,22 @@
   <option value="medical-debt">Medical debt</option>
   <option value="older-americans">Older Americans</option>
   <option value="payday-loans">Payday loans</option>
+  <option value="people-with-disabilities">People with disabilities</option>
+  <option value="personnel">Personnel</option>
   <option value="research">Research</option>
+  <option value="retirement">Retirement</option>
   <option value="reverse-mortgages">Reverse mortgages</option>
   <option value="rulemaking">Rulemaking</option>
   <option value="servicemembers">Servicemembers</option>
   <option value="small-business-lending">Small business lending</option>
   <option value="student-loans">Student loans</option>
   <option value="students">Students</option>
+  <option value="supervision">Supervision</option>
   <option value="technology">Technology</option>
   <option value="video">Video</option>
   <option value="virtual-currency">Virtual currency</option>
+  <option value="youth">Youth</option>
+  <option value="youth-employment">Youth employment</option>
 </select>
             </div>
         </div>

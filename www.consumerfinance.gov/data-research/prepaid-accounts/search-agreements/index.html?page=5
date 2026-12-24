@@ -437,9 +437,9 @@
 <li class="o-mega-menu__content-item o-mega-menu__content-2-item"
     >
     <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/regulations/"
+       href="/rules-policy/regulatory-agenda/"
        >
-        Interactive Regulations
+        Regulatory Agenda
     </a>
 </li>
             </ul>
@@ -466,14 +466,6 @@
         Notices and Opportunities to Comment
     </a>
 </li>
-<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
-    >
-    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/regulatory-agenda/"
-       >
-        Regulatory Agenda
-    </a>
-</li>
             </ul>
         </div>
     </div>
@@ -488,14 +480,6 @@
        href="/rules-policy/competition-innovation/"
        >
         Competition and Innovation
-    </a>
-</li>
-<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
-    >
-    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/advisory-committees/"
-       >
-        Advisory Committees
     </a>
 </li>
             </ul>
@@ -2184,37 +2168,6 @@
 </article>
 <article class="results__item">
     <h4 class="h3">
-        <a href="/data-research/prepaid-accounts/search-agreements/detail/116222/">Ambit Energy</a>
-    </h4>
-    <div class="content-l">
-        <div class="content-l__col content-l__col-1-2">
-            <dl>
-                <dt>Issuer name</dt>
-                <dd>SUNRISE BANKS, NATIONAL ASSOCIATION</dd>
-                <dt>Prepaid product type</dt>
-                <dd>Refunds</dd>
-                <dt>Program manager</dt>
-                <dd>North Lane Technologies, Inc.</dd>
-                <dt>Other relevant parties</dt>
-                <dd>Ambit Energy</dd>
-                <dt>Current status</dt>
-                <dd>Active</dd>
-            </dl>
-        </div>
-        <div class="content-l__col content-l__col-1-2">
-            <h5 class="h4 u-mb5">Download most recent agreement files</h5>
-            <p class="u-break-word">
-                <a class="a-link" href="https://files.consumerfinance.gov/a/assets/prepaid-agreements/Ambit_Energy_01_22_2021.zip"><span class="a-link__text">Ambit_Energy_01_22_2021.zip</span> <cfpb-icon name="download"></cfpb-icon></a>
-            </p>
-            <div class="block block--sub">
-                <h5 class="h4 u-mb5">View all agreement files</h5>
-            <p><a href="/data-research/prepaid-accounts/search-agreements/detail/116222/">View all agreements for Ambit Energy</a></p>
-            </div>
-        </div>
-    </div>
-</article>
-<article class="results__item">
-    <h4 class="h3">
         <a href="/data-research/prepaid-accounts/search-agreements/detail/163348/">Ambit Energy</a>
     </h4>
     <div class="content-l">
@@ -2240,6 +2193,37 @@
             <div class="block block--sub">
                 <h5 class="h4 u-mb5">View all agreement files</h5>
             <p><a href="/data-research/prepaid-accounts/search-agreements/detail/163348/">View all agreements for Ambit Energy</a></p>
+            </div>
+        </div>
+    </div>
+</article>
+<article class="results__item">
+    <h4 class="h3">
+        <a href="/data-research/prepaid-accounts/search-agreements/detail/116222/">Ambit Energy</a>
+    </h4>
+    <div class="content-l">
+        <div class="content-l__col content-l__col-1-2">
+            <dl>
+                <dt>Issuer name</dt>
+                <dd>SUNRISE BANKS, NATIONAL ASSOCIATION</dd>
+                <dt>Prepaid product type</dt>
+                <dd>Refunds</dd>
+                <dt>Program manager</dt>
+                <dd>North Lane Technologies, Inc.</dd>
+                <dt>Other relevant parties</dt>
+                <dd>Ambit Energy</dd>
+                <dt>Current status</dt>
+                <dd>Active</dd>
+            </dl>
+        </div>
+        <div class="content-l__col content-l__col-1-2">
+            <h5 class="h4 u-mb5">Download most recent agreement files</h5>
+            <p class="u-break-word">
+                <a class="a-link" href="https://files.consumerfinance.gov/a/assets/prepaid-agreements/Ambit_Energy_01_22_2021.zip"><span class="a-link__text">Ambit_Energy_01_22_2021.zip</span> <cfpb-icon name="download"></cfpb-icon></a>
+            </p>
+            <div class="block block--sub">
+                <h5 class="h4 u-mb5">View all agreement files</h5>
+            <p><a href="/data-research/prepaid-accounts/search-agreements/detail/116222/">View all agreements for Ambit Energy</a></p>
             </div>
         </div>
     </div>

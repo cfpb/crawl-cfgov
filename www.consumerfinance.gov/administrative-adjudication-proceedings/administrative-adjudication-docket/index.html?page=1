@@ -439,9 +439,9 @@
 <li class="o-mega-menu__content-item o-mega-menu__content-2-item"
     >
     <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/regulations/"
+       href="/rules-policy/regulatory-agenda/"
        >
-        Interactive Regulations
+        Regulatory Agenda
     </a>
 </li>
             </ul>
@@ -468,14 +468,6 @@
         Notices and Opportunities to Comment
     </a>
 </li>
-<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
-    >
-    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/regulatory-agenda/"
-       >
-        Regulatory Agenda
-    </a>
-</li>
             </ul>
         </div>
     </div>
@@ -490,14 +482,6 @@
        href="/rules-policy/competition-innovation/"
        >
         Competition and Innovation
-    </a>
-</li>
-<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
-    >
-    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/advisory-committees/"
-       >
-        Advisory Committees
     </a>
 </li>
             </ul>
@@ -1128,40 +1112,21 @@
   <option value="add-on-products">Add-on products</option>
   <option value="auto-loans">Auto loans</option>
   <option value="banking">Banking</option>
-  <option value="checking-account">Checking account</option>
-  <option value="civil-penalty-fund">Civil Penalty Fund</option>
   <option value="credit-cards">Credit cards</option>
   <option value="credit-reports-and-scores">Credit reports and scores</option>
-  <option value="credit-unions">Credit unions</option>
-  <option value="data">Data</option>
-  <option value="debit-cards">Debit cards</option>
   <option value="debt-collection">Debt collection</option>
-  <option value="deceptive-practices">Deceptive practices</option>
-  <option value="electronic-payments">Electronic payments</option>
   <option value="enforcement">Enforcement</option>
-  <option value="fair-credit-reporting-act">Fair Credit Reporting Act</option>
   <option value="fair-lending">Fair lending</option>
   <option value="financial-service-providers">Financial service providers</option>
-  <option value="foreclosure">Foreclosure</option>
   <option value="home-mortgage-disclosure-act">Home Mortgage Disclosure Act</option>
-  <option value="identity-theft-fraud">Identity theft and fraud</option>
-  <option value="medical-debt">Medical debt</option>
   <option value="military-lending-act">Military Lending Act</option>
-  <option value="money-transfers">Money transfers</option>
   <option value="mortgage-origination">Mortgage origination</option>
   <option value="mortgages">Mortgages</option>
-  <option value="mortgage-servicing">Mortgage servicing</option>
-  <option value="overdraft">Overdraft</option>
   <option value="payday-loans">Payday loans</option>
-  <option value="prepaid-cards">Prepaid cards</option>
   <option value="regulation-e">Regulation E</option>
-  <option value="regulation-n">Regulation N</option>
-  <option value="remittances">Remittances</option>
-  <option value="reverse-mortgages">Reverse mortgages</option>
   <option value="servicemembers">Servicemembers</option>
   <option value="small-dollar-lending">Small dollar lending</option>
   <option value="student-loans">Student loans</option>
-  <option value="truth-in-lending-act">Truth in Lending Act (TILA)</option>
 </select>
             </div>
         </div>

@@ -438,9 +438,9 @@
 <li class="o-mega-menu__content-item o-mega-menu__content-2-item"
     >
     <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/regulations/"
+       href="/rules-policy/regulatory-agenda/"
        >
-        Interactive Regulations
+        Regulatory Agenda
     </a>
 </li>
             </ul>
@@ -467,14 +467,6 @@
         Notices and Opportunities to Comment
     </a>
 </li>
-<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
-    >
-    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/regulatory-agenda/"
-       >
-        Regulatory Agenda
-    </a>
-</li>
             </ul>
         </div>
     </div>
@@ -489,14 +481,6 @@
        href="/rules-policy/competition-innovation/"
        >
         Competition and Innovation
-    </a>
-</li>
-<li class="o-mega-menu__content-item o-mega-menu__content-2-item"
-    >
-    <a class="o-mega-menu__content-link o-mega-menu__content-2-link"
-       href="/rules-policy/advisory-committees/"
-       >
-        Advisory Committees
     </a>
 </li>
             </ul>
@@ -1164,21 +1148,21 @@
   <option value="fair-credit-reporting-act">Fair Credit Reporting Act</option>
   <option value="fair-debt-collection-practices-act">Fair Debt Collection Practices Act</option>
   <option value="fair-lending">Fair lending</option>
+  <option value="financial-coaching">Financial coaching</option>
   <option value="financial-education">Financial education</option>
   <option value="financial-service-providers">Financial service providers</option>
   <option value="financial-well-being">Financial well-being</option>
+  <option value="foia">FOIA</option>
   <option value="foreclosure">Foreclosure</option>
   <option value="home-mortgage-disclosure-act">Home Mortgage Disclosure Act</option>
-  <option value="identity-theft-fraud">Identity theft and fraud</option>
   <option value="innovation">Innovation</option>
   <option value="junk-fees">Junk fees</option>
   <option value="medical-debt">Medical debt</option>
   <option value="military-lending-act">Military Lending Act</option>
-  <option value="mobile-financial-services">Mobile financial services</option>
   <option value="money-transfers">Money transfers</option>
+  <option value="mortgage-origination">Mortgage origination</option>
   <option value="mortgages">Mortgages</option>
   <option value="mortgage-servicing">Mortgage servicing</option>
-  <option value="older-americans">Older Americans</option>
   <option value="open-government">Open government</option>
   <option value="overdraft">Overdraft</option>
   <option value="partnerships">Partnerships</option>
@@ -1190,20 +1174,15 @@
   <option value="redlining">Redlining</option>
   <option value="regulation-b">Regulation B</option>
   <option value="regulation-e">Regulation E</option>
+  <option value="regulation-g">Regulation G</option>
   <option value="regulation-i">Regulation I</option>
+  <option value="regulation-m">Regulation M</option>
   <option value="regulation-n">Regulation N</option>
-  <option value="regulation-o">Regulation O</option>
   <option value="regulation-v">Regulation V</option>
-  <option value="regulation-z">Regulation Z</option>
-  <option value="research">Research</option>
-  <option value="reverse-mortgages">Reverse mortgages</option>
   <option value="rulemaking">Rulemaking</option>
-  <option value="saving">Saving</option>
-  <option value="sbrefa">SBREFA</option>
   <option value="servicemembers">Servicemembers</option>
   <option value="small-dollar-lending">Small dollar lending</option>
   <option value="student-loans">Student loans</option>
-  <option value="students">Students</option>
   <option value="supervision">Supervision</option>
   <option value="truth-in-lending-act">Truth in Lending Act (TILA)</option>
   <option value="udaaps">UDAAPs</option>
@@ -1278,13 +1257,139 @@
       <cfpb-icon name="approved-round"></cfpb-icon>
       <div class="m-notification__content"
           >
-          <div class="m-notification__message">331 filtered results</div>
+          <div class="m-notification__message">334 filtered results</div>
       </div>
   </div>
         </div>
             <section class="block
                             block--sub"
                      data-cy="filterable-list-results">
+                        <article class="o-post-preview" lang="en">
+    <div class="m-meta-header">
+        <div class="m-meta-header__item-group">
+                <span class="m-meta-header__item">
+        Request for comment or information
+                </span>
+        </div>
+        <div class="m-meta-header__item">
+            <span class="a-date">
+                Published
+                <span class="datetime"><time datetime="2022-01-26T00:00:00">JAN 26, 2022</time></span>
+            </span>
+        </div>
+    </div>
+    <div class="o-post-preview__content">
+        <h3 class="o-post-preview__title">
+            <a href="/rules-policy/notice-opportunities-comment/archive-closed/request-for-information-fees-imposed-by-providers-of-consumer-financial-products-or-services/">Request for Information: Fees Imposed by Providers of Consumer Financial Products or Services</a>
+        </h3>
+        <div class="o-post-preview__description">
+            The Consumer Financial Protection Bureau (Bureau or CFPB) is seeking comments from the public related to fees that are not subject to competitive processes that ensure fair pricing. The submissions to this request for information will serve to assist the CFPB and policymakers in exercising its enforcement, supervision, regulatory, and other authorities to create fairer, more transparent, and competitive consumer financial markets.
+        </div>
+<div>
+    <ul class="m-tag-group" aria-label="Topics">
+        <li>
+            <a href="?topics=banking" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Banking</span>
+            </a>
+        </li>
+        <li>
+            <a href="?topics=checking-account" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Checking account</span>
+            </a>
+        </li>
+        <li>
+            <a href="?topics=credit-cards" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Credit cards</span>
+            </a>
+        </li>
+        <li>
+            <a href="?topics=mortgages" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Mortgages</span>
+            </a>
+        </li>
+        <li>
+            <a href="?topics=prepaid-cards" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Prepaid cards</span>
+            </a>
+        </li>
+        <li>
+            <a href="?topics=servicemembers" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Servicemembers</span>
+            </a>
+        </li>
+        <li>
+            <a href="?topics=students" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Students</span>
+            </a>
+        </li>
+    </ul>
+</div>
+        </div>
+</article>
+                        <article class="o-post-preview" lang="en">
+    <div class="m-meta-header">
+        <div class="m-meta-header__item-group">
+                <span class="m-meta-header__item">
+        Request for comment or information
+                </span>
+        </div>
+        <div class="m-meta-header__item">
+            <span class="a-date">
+                Published
+                <span class="datetime"><time datetime="2022-01-24T00:00:00">JAN 24, 2022</time></span>
+            </span>
+        </div>
+    </div>
+    <div class="o-post-preview__content">
+        <h3 class="o-post-preview__title">
+            <a href="/rules-policy/notice-opportunities-comment/archive-closed/notice-and-request-for-comment-regarding-cfpbs-inquiry-into-bnpl-providers/">Notice and Request for Comment Regarding the CFPB&#39;s Inquiry Into Buy-Now-Pay-Later (BNPL) Providers</a>
+        </h3>
+        <div class="o-post-preview__description">
+            The Bureau invites any interested parties, including consumers, small businesses, consumer advocates, financial institutions, trade associations, investors, state and Federal regulators and Attorneys General, and experts in consumer lending, payments, and marketing to submit comments to inform its inquiry into BNPL products.
+        </div>
+<div>
+    <ul class="m-tag-group" aria-label="Topics">
+        <li>
+            <a href="?topics=debit-cards" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Debit cards</span>
+            </a>
+        </li>
+        <li>
+            <a href="?topics=electronic-payments" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Electronic payments</span>
+            </a>
+        </li>
+        <li>
+            <a href="?topics=financial-service-providers" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Financial service providers</span>
+            </a>
+        </li>
+        <li>
+            <a href="?topics=mobile-financial-services" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Mobile financial services</span>
+            </a>
+        </li>
+        <li>
+            <a href="?topics=small-dollar-lending" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Small dollar lending</span>
+            </a>
+        </li>
+    </ul>
+</div>
+        </div>
+</article>
                         <article class="o-post-preview" lang="en">
     <div class="m-meta-header">
         <div class="m-meta-header__item-group">
@@ -1649,6 +1754,39 @@
             <a href="?topics=equal-credit-opportunity-act" class="a-tag-topic">
                 <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
                 <span class="a-tag-topic__text">Equal Credit Opportunity Act</span>
+            </a>
+        </li>
+    </ul>
+</div>
+        </div>
+</article>
+                        <article class="o-post-preview" lang="en">
+    <div class="m-meta-header">
+        <div class="m-meta-header__item-group">
+                <span class="m-meta-header__item">
+        Proposed rule
+                </span>
+        </div>
+        <div class="m-meta-header__item">
+            <span class="a-date">
+                Published
+                <span class="datetime"><time datetime="2020-11-05T00:00:00">NOV 05, 2020</time></span>
+            </span>
+        </div>
+    </div>
+    <div class="o-post-preview__content">
+        <h3 class="o-post-preview__title">
+            <a href="/rules-policy/notice-opportunities-comment/archive-closed/role-supervisory-guidance/">Role of Supervisory Guidance</a>
+        </h3>
+        <div class="o-post-preview__description">
+            The Bureau and other agencies are inviting comment on a proposed rule that would codify the Interagency Statement Clarifying the Role of Supervisory Guidance.
+        </div>
+<div>
+    <ul class="m-tag-group" aria-label="Topics">
+        <li>
+            <a href="?topics=supervision" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Supervision</span>
             </a>
         </li>
     </ul>
@@ -2308,125 +2446,6 @@
             <a href="?topics=supervision" class="a-tag-topic">
                 <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
                 <span class="a-tag-topic__text">Supervision</span>
-            </a>
-        </li>
-    </ul>
-</div>
-        </div>
-</article>
-                        <article class="o-post-preview" lang="en">
-    <div class="m-meta-header">
-        <div class="m-meta-header__item">
-            <span class="a-date">
-                Published
-                <span class="datetime"><time datetime="2019-08-02T00:00:00">AUG 02, 2019</time></span>
-            </span>
-        </div>
-    </div>
-    <div class="o-post-preview__content">
-        <h3 class="o-post-preview__title">
-            <a href="/rules-policy/notice-opportunities-comment/archive-closed/debt-collection-practices-regulation-f-extension-comment-period/">Debt Collection Practices (Regulation F); Extension of Comment Period</a>
-        </h3>
-        <div class="o-post-preview__description">
-            The Bureau is extending the comment period for the debt collection NPRM published May 21, 2019. Responses to the NPRM must now be received on or before September 18, 2019.
-        </div>
-<div>
-    <ul class="m-tag-group" aria-label="Topics">
-        <li>
-            <a href="?topics=compliance" class="a-tag-topic">
-                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
-                <span class="a-tag-topic__text">Compliance</span>
-            </a>
-        </li>
-        <li>
-            <a href="?topics=debt-collection" class="a-tag-topic">
-                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
-                <span class="a-tag-topic__text">Debt collection</span>
-            </a>
-        </li>
-        <li>
-            <a href="?topics=fair-debt-collection-practices-act" class="a-tag-topic">
-                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
-                <span class="a-tag-topic__text">Fair Debt Collection Practices Act</span>
-            </a>
-        </li>
-        <li>
-            <a href="?topics=rulemaking" class="a-tag-topic">
-                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
-                <span class="a-tag-topic__text">Rulemaking</span>
-            </a>
-        </li>
-    </ul>
-</div>
-        </div>
-</article>
-                        <article class="o-post-preview" lang="en">
-    <div class="m-meta-header">
-        <div class="m-meta-header__item">
-            <span class="a-date">
-                Published
-                <span class="datetime"><time datetime="2019-07-31T00:00:00">JUL 31, 2019</time></span>
-            </span>
-        </div>
-    </div>
-    <div class="o-post-preview__content">
-        <h3 class="o-post-preview__title">
-            <a href="/rules-policy/notice-opportunities-comment/archive-closed/home-mortgage-disclosure-regulation-c-reopening-comment-period/">Home Mortgage Disclosure (Regulation C); Reopening of Comment Period</a>
-        </h3>
-        <div class="o-post-preview__description">
-            The Bureau is reopening the comment period for certain aspects of the 2019 Notice of Proposed Rulemaking related to Regulation C, which implements the Home Mortgage Disclosure Act.
-        </div>
-<div>
-    <ul class="m-tag-group" aria-label="Topics">
-        <li>
-            <a href="?topics=home-mortgage-disclosure-act" class="a-tag-topic">
-                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
-                <span class="a-tag-topic__text">Home Mortgage Disclosure Act</span>
-            </a>
-        </li>
-        <li>
-            <a href="?topics=mortgages" class="a-tag-topic">
-                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
-                <span class="a-tag-topic__text">Mortgages</span>
-            </a>
-        </li>
-    </ul>
-</div>
-        </div>
-</article>
-                        <article class="o-post-preview" lang="en">
-    <div class="m-meta-header">
-        <div class="m-meta-header__item-group">
-                <span class="m-meta-header__item">
-        Advance notice of proposed rulemaking
-                </span>
-        </div>
-        <div class="m-meta-header__item">
-            <span class="a-date">
-                Published
-                <span class="datetime"><time datetime="2019-07-25T00:00:00">JUL 25, 2019</time></span>
-            </span>
-        </div>
-    </div>
-    <div class="o-post-preview__content">
-        <h3 class="o-post-preview__title">
-            <a href="/rules-policy/notice-opportunities-comment/archive-closed/qualified-mortgage-definition-under-truth-lending-act-regulation-z/">Qualified Mortgage Definition under the Truth in Lending Act (Regulation Z)</a>
-        </h3>
-        <div class="o-post-preview__description">
-            The Bureau of Consumer Financial Protection (Bureau) is issuing this Advance Notice of Proposed Rulemaking (ANPR) because it is considering whether to propose revisions to Regulation Z’s general qualified mortgage definition.
-        </div>
-<div>
-    <ul class="m-tag-group" aria-label="Topics">
-        <li>
-            <a href="?topics=mortgages" class="a-tag-topic">
-                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
-                <span class="a-tag-topic__text">Mortgages</span>
-            </a>
-        </li>
-        <li>
-            <a href="?topics=rulemaking" class="a-tag-topic">
-                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
-                <span class="a-tag-topic__text">Rulemaking</span>
             </a>
         </li>
     </ul>

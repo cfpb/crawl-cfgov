@@ -1097,17 +1097,19 @@
                 <select name="topics" id="o-filterable-list-controls-topics" class="o-multiselect" data-placeholder="Search for topics" multiple>
   <option value="academic-research-council">Academic Research Council</option>
   <option value="access-to-credit">Access to credit</option>
-  <option value="advanced-technology">Advanced technology</option>
-  <option value="banking">Banking</option>
+  <option value="auto-loans">Auto loans</option>
   <option value="behavioral-economics">Behavioral economics</option>
   <option value="business-loans">Business loans</option>
   <option value="cfpb-research-conference">CFPB Research Conference</option>
   <option value="community-bank-advisory-council">Community Bank Advisory Council</option>
+  <option value="compliance">Compliance</option>
   <option value="consumer-advisory-board">Consumer Advisory Board</option>
+  <option value="credit-reports-and-scores">Credit reports and scores</option>
   <option value="credit-union-advisory-council">Credit Union Advisory Council</option>
-  <option value="credit-unions">Credit unions</option>
   <option value="data">Data</option>
   <option value="debt-collection">Debt collection</option>
+  <option value="deceptive-practices">Deceptive practices</option>
+  <option value="disasters-and-emergencies">Disasters and emergencies</option>
   <option value="enforcement">Enforcement</option>
   <option value="fair-lending">Fair lending</option>
   <option value="financial-education">Financial education</option>
@@ -1115,7 +1117,6 @@
   <option value="financial-well-being">Financial well-being</option>
   <option value="home-mortgage-disclosure-act">Home Mortgage Disclosure Act</option>
   <option value="identity-theft-fraud">Identity theft and fraud</option>
-  <option value="innovation">Innovation</option>
   <option value="medical-debt">Medical debt</option>
   <option value="older-americans">Older Americans</option>
   <option value="payday-loans">Payday loans</option>
@@ -1126,9 +1127,11 @@
   <option value="small-business-lending">Small business lending</option>
   <option value="student-loans">Student loans</option>
   <option value="students">Students</option>
+  <option value="supervision">Supervision</option>
   <option value="technology">Technology</option>
   <option value="video">Video</option>
   <option value="virtual-currency">Virtual currency</option>
+  <option value="youth">Youth</option>
 </select>
             </div>
         </div>
@@ -1199,83 +1202,13 @@
       <cfpb-icon name="approved-round"></cfpb-icon>
       <div class="m-notification__content"
           >
-          <div class="m-notification__message">226 filtered results</div>
+          <div class="m-notification__message">221 filtered results</div>
       </div>
   </div>
         </div>
             <section class="block
                             block--sub"
                      data-cy="filterable-list-results">
-                        <article class="o-post-preview" lang="en">
-    <div class="m-meta-header">
-        <div class="m-meta-header__item">
-            <span class="a-date">
-                <span class="datetime"><time datetime="2022-04-07T13:00:00-0400">APR 07, 2022</time></span>
-            </span>
-        </div>
-    </div>
-    <div class="o-post-preview__content">
-        <time class="calendar-icon"
-            data-month="Apr"
-            data-day="7"
-            datetime="Thu Apr  7 13:00:00 2022"
-            aria-hidden="true">
-        </time>
-        <h3 class="o-post-preview__title">
-            <a href="/about-us/events/archive-past-events/april-2022-combined-community-bank-advisory-council-and-credit-union-advisory-council-meeting/">April 2022 Combined Community Bank Advisory Council and Credit Union Advisory Council Meeting</a>
-        </h3>
-        <div class="o-post-preview__subtitle">
-            Via WebEx - <span class="datetime"><time datetime="2022-04-07T13:00:00-0400">APR 07, 2022</time>
-    <span>@</span>
-    <time datetime="2022-04-07T13:00:00-0400">
-        01:00 PM EDT
-    </time></span>
-        </div>
-        <div class="o-post-preview__description">
-            The Community Bank Advisory Council and the Credit Union Advisory Council will meet and discuss broad policy matters related to the Bureau’s Unified Regulatory Agenda and general scope of authority.
-        </div>
-        </div>
-</article>
-                        <article class="o-post-preview" lang="en">
-    <div class="m-meta-header">
-        <div class="m-meta-header__item">
-            <span class="a-date">
-                <span class="datetime"><time datetime="2022-04-06T13:00:00-0400">APR 06, 2022</time></span>
-            </span>
-        </div>
-    </div>
-    <div class="o-post-preview__content">
-        <time class="calendar-icon"
-            data-month="Apr"
-            data-day="6"
-            datetime="Wed Apr  6 13:00:00 2022"
-            aria-hidden="true">
-        </time>
-        <h3 class="o-post-preview__title">
-            <a href="/about-us/events/archive-past-events/april-2022-consumer-advisory-board-meeting/">April 2022 Consumer Advisory Board Meeting</a>
-        </h3>
-        <div class="o-post-preview__subtitle">
-            Via WebEx - <span class="datetime"><time datetime="2022-04-06T13:00:00-0400">APR 06, 2022</time>
-    <span>@</span>
-    <time datetime="2022-04-06T13:00:00-0400">
-        01:00 PM EDT
-    </time></span>
-        </div>
-        <div class="o-post-preview__description">
-            The CAB will discuss broad policy matters related to the Bureau’s Unified Regulatory Agenda and general scope of authority.
-        </div>
-<div>
-    <ul class="m-tag-group" aria-label="Topics">
-        <li>
-            <a href="?topics=consumer-advisory-board" class="a-tag-topic">
-                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
-                <span class="a-tag-topic__text">Consumer Advisory Board</span>
-            </a>
-        </li>
-    </ul>
-</div>
-        </div>
-</article>
                         <article class="o-post-preview" lang="en">
     <div class="m-meta-header">
         <div class="m-meta-header__item">
@@ -1581,50 +1514,6 @@ The event is open to the public and will be streamed live on the Bureau’s YouT
     <div class="m-meta-header">
         <div class="m-meta-header__item">
             <span class="a-date">
-                <span class="datetime"><time datetime="2021-08-18T09:00:00-0400">AUG 18, 2021</time></span>
-            </span>
-        </div>
-    </div>
-    <div class="o-post-preview__content">
-        <time class="calendar-icon"
-            data-month="Aug"
-            data-day="18"
-            datetime="Wed Aug 18 09:00:00 2021"
-            aria-hidden="true">
-        </time>
-        <h3 class="o-post-preview__title">
-            <a href="/about-us/events/archive-past-events/providing-assistance-to-low-income-renters-and-small-landlords/">Providing Assistance to Low-Income Renters and Small Landlords</a>
-        </h3>
-        <div class="o-post-preview__subtitle">
-            Virtual - <span class="datetime"><time datetime="2021-08-18T09:00:00-0400">AUG 18, 2021</time>
-    <span>@</span>
-    <time datetime="2021-08-18T09:00:00-0400">
-        09:00 AM EDT
-    </time></span>
-        </div>
-        <div class="o-post-preview__description">
-            From August 18 to December 5, 2021, CFPB sponsored a tech sprint focused on addressing financial hardship and housing insecurity.
-        </div>
-        <div class="o-post-preview__byline-group">
-                By 
-                Julie Sternberg</a>
-        </div>
-<div>
-    <ul class="m-tag-group" aria-label="Topics">
-        <li>
-            <a href="?topics=innovation" class="a-tag-topic">
-                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
-                <span class="a-tag-topic__text">Innovation</span>
-            </a>
-        </li>
-    </ul>
-</div>
-        </div>
-</article>
-                        <article class="o-post-preview" lang="en">
-    <div class="m-meta-header">
-        <div class="m-meta-header__item">
-            <span class="a-date">
                 <span class="datetime"><time datetime="2021-08-13T13:00:00-0400">AUG 13, 2021</time></span>
             </span>
         </div>
@@ -1857,50 +1746,6 @@ The event is open to the public and will be streamed live on the Bureau’s YouT
     <div class="m-meta-header">
         <div class="m-meta-header__item">
             <span class="a-date">
-                <span class="datetime"><time datetime="2021-03-22T09:00:00-0400">MAR 22, 2021</time></span>
-            </span>
-        </div>
-    </div>
-    <div class="o-post-preview__content">
-        <time class="calendar-icon"
-            data-month="Mar"
-            data-day="22"
-            datetime="Mon Mar 22 09:00:00 2021"
-            aria-hidden="true">
-        </time>
-        <h3 class="o-post-preview__title">
-            <a href="/about-us/events/archive-past-events/home-mortgage-disclosure-act-virtual-tech-sprint/">Home Mortgage Disclosure Act Virtual Tech Sprint</a>
-        </h3>
-        <div class="o-post-preview__subtitle">
-            Virtual - <span class="datetime"><time datetime="2021-03-22T09:00:00-0400">MAR 22, 2021</time>
-    <span>@</span>
-    <time datetime="2021-03-22T09:00:00-0400">
-        09:00 AM EDT
-    </time></span>
-        </div>
-        <div class="o-post-preview__description">
-            Search description	On March 22-26, 2021, the CFPB hosted the Home Mortgage Disclosure Act (HMDA) Virtual Tech Sprint.
-        </div>
-        <div class="o-post-preview__byline-group">
-                By 
-                Julie Sternberg</a>
-        </div>
-<div>
-    <ul class="m-tag-group" aria-label="Topics">
-        <li>
-            <a href="?topics=innovation" class="a-tag-topic">
-                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
-                <span class="a-tag-topic__text">Innovation</span>
-            </a>
-        </li>
-    </ul>
-</div>
-        </div>
-</article>
-                        <article class="o-post-preview" lang="en">
-    <div class="m-meta-header">
-        <div class="m-meta-header__item">
-            <span class="a-date">
                 <span class="datetime"><time datetime="2021-01-05T13:00:00-0500">JAN 05, 2021</time></span>
             </span>
         </div>
@@ -2063,50 +1908,6 @@ The event is open to the public and will be streamed live on the Bureau’s YouT
     <div class="m-meta-header">
         <div class="m-meta-header__item">
             <span class="a-date">
-                <span class="datetime"><time datetime="2020-10-05T09:00:00-0400">OCT 05, 2020</time></span>
-            </span>
-        </div>
-    </div>
-    <div class="o-post-preview__content">
-        <time class="calendar-icon"
-            data-month="Oct"
-            data-day="5"
-            datetime="Mon Oct  5 09:00:00 2020"
-            aria-hidden="true">
-        </time>
-        <h3 class="o-post-preview__title">
-            <a href="/about-us/events/archive-past-events/tech-sprint-on-electronic-disclosures-of-adverse-action-notices/">Tech Sprint on Electronic Disclosures of Adverse Action Notices</a>
-        </h3>
-        <div class="o-post-preview__subtitle">
-            Virtual - <span class="datetime"><time datetime="2020-10-05T09:00:00-0400">OCT 05, 2020</time>
-    <span>@</span>
-    <time datetime="2020-10-05T09:00:00-0400">
-        09:00 AM EDT
-    </time></span>
-        </div>
-        <div class="o-post-preview__description">
-            On October 5-9, 2020, the CFPB hosted a virtual tech sprint on Electronic Disclosures of Adverse Action Notices (AANs).
-        </div>
-        <div class="o-post-preview__byline-group">
-                By 
-                Julie Sternberg</a>
-        </div>
-<div>
-    <ul class="m-tag-group" aria-label="Topics">
-        <li>
-            <a href="?topics=innovation" class="a-tag-topic">
-                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
-                <span class="a-tag-topic__text">Innovation</span>
-            </a>
-        </li>
-    </ul>
-</div>
-        </div>
-</article>
-                        <article class="o-post-preview" lang="en">
-    <div class="m-meta-header">
-        <div class="m-meta-header__item">
-            <span class="a-date">
                 <span class="datetime"><time datetime="2020-09-24T13:00:00-0400">SEP 24, 2020</time></span>
             </span>
         </div>
@@ -2247,6 +2048,224 @@ The event is open to the public and will be streamed live on the Bureau’s YouT
 </div>
         </div>
 </article>
+                        <article class="o-post-preview" lang="en">
+    <div class="m-meta-header">
+        <div class="m-meta-header__item">
+            <span class="a-date">
+                <span class="datetime"><time datetime="2020-07-29T09:30:00-0400">JUL 29, 2020</time></span>
+            </span>
+        </div>
+    </div>
+    <div class="o-post-preview__content">
+        <time class="calendar-icon"
+            data-month="Jul"
+            data-day="29"
+            datetime="Wed Jul 29 09:30:00 2020"
+            aria-hidden="true">
+        </time>
+        <h3 class="o-post-preview__title">
+            <a href="/about-us/events/archive-past-events/cfpb-symposium-cost-benefit-analysis-consumer-financial-protection-regulation/">CFPB Symposium: Cost-Benefit Analysis in Consumer Financial Protection Regulation</a>
+        </h3>
+        <div class="o-post-preview__subtitle">
+            Virtual - <span class="datetime"><time datetime="2020-07-29T09:30:00-0400">JUL 29, 2020</time>
+    <span>@</span>
+    <time datetime="2020-07-29T09:30:00-0400">
+        09:30 AM EDT
+    </time></span>
+        </div>
+        <div class="o-post-preview__description">
+            This Symposium will focus on the use of cost benefit analysis in consumer financial protection regulation.
+        </div>
+<div>
+    <ul class="m-tag-group" aria-label="Topics">
+        <li>
+            <a href="?topics=rulemaking" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Rulemaking</span>
+            </a>
+        </li>
+    </ul>
+</div>
+        </div>
+</article>
+                        <article class="o-post-preview" lang="en">
+    <div class="m-meta-header">
+        <div class="m-meta-header__item">
+            <span class="a-date">
+                <span class="datetime"><time datetime="2020-07-17T14:00:00-0400">JUL 17, 2020</time></span>
+            </span>
+        </div>
+    </div>
+    <div class="o-post-preview__content">
+        <time class="calendar-icon"
+            data-month="Jul"
+            data-day="17"
+            datetime="Fri Jul 17 14:00:00 2020"
+            aria-hidden="true">
+        </time>
+        <h3 class="o-post-preview__title">
+            <a href="/about-us/events/archive-past-events/national-diversity-council-virtual-coffee-director-kraninger/">Consumer Financial Protection Week: National Diversity Council “virtual coffee break” with Director Kraninger</a>
+        </h3>
+        <div class="o-post-preview__subtitle">
+            Virtual - <span class="datetime"><time datetime="2020-07-17T14:00:00-0400">JUL 17, 2020</time>
+    <span>@</span>
+    <time datetime="2020-07-17T14:00:00-0400">
+        02:00 PM EDT
+    </time></span>
+        </div>
+        <div class="o-post-preview__description">
+            Director Kraninger will participate in a “virtual coffee break” with the National Diversity Coalition and the National Asian American Coalition to discuss consumer protections related to mortgages and COVID-related issues.
+        </div>
+<div>
+    <ul class="m-tag-group" aria-label="Topics">
+        <li>
+            <a href="?topics=disasters-and-emergencies" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Disasters and emergencies</span>
+            </a>
+        </li>
+        <li>
+            <a href="?topics=diversity-and-inclusion" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Diversity and inclusion</span>
+            </a>
+        </li>
+    </ul>
+</div>
+        </div>
+</article>
+                        <article class="o-post-preview" lang="en">
+    <div class="m-meta-header">
+        <div class="m-meta-header__item">
+            <span class="a-date">
+                <span class="datetime"><time datetime="2020-07-17T11:00:00-0400">JUL 17, 2020</time></span>
+            </span>
+        </div>
+    </div>
+    <div class="o-post-preview__content">
+        <time class="calendar-icon"
+            data-month="Jul"
+            data-day="17"
+            datetime="Fri Jul 17 11:00:00 2020"
+            aria-hidden="true">
+        </time>
+        <h3 class="o-post-preview__title">
+            <a href="/about-us/events/archive-past-events/consumer-response-trends-capability-tool-launch-demo/">Consumer Financial Protection Week: Consumer response trends capability tool launch and demo</a>
+        </h3>
+        <div class="o-post-preview__subtitle">
+            Virtual - <span class="datetime"><time datetime="2020-07-17T11:00:00-0400">JUL 17, 2020</time>
+    <span>@</span>
+    <time datetime="2020-07-17T11:00:00-0400">
+        11:00 AM EDT
+    </time></span>
+        </div>
+        <div class="o-post-preview__description">
+            The Office of Consumer Response will present the latest enhancements to the Bureau’s public-facing Consumer Complaint Database, including an all new trends feature that will enable users to view and analyze complaint data over time to help the marketplace understand current and recent conditions.
+        </div>
+<div>
+    <ul class="m-tag-group" aria-label="Topics">
+        <li>
+            <a href="?topics=consumer-complaints" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Consumer complaints</span>
+            </a>
+        </li>
+    </ul>
+</div>
+        </div>
+</article>
+                        <article class="o-post-preview" lang="en">
+    <div class="m-meta-header">
+        <div class="m-meta-header__item">
+            <span class="a-date">
+                <span class="datetime"><time datetime="2020-07-16T15:00:00-0400">JUL 16, 2020</time></span>
+            </span>
+        </div>
+    </div>
+    <div class="o-post-preview__content">
+        <time class="calendar-icon"
+            data-month="Jul"
+            data-day="16"
+            datetime="Thu Jul 16 15:00:00 2020"
+            aria-hidden="true">
+        </time>
+        <h3 class="o-post-preview__title">
+            <a href="/about-us/events/archive-past-events/taskforce-public-hearing/">Consumer Financial Protection Week: Taskforce public hearing</a>
+        </h3>
+        <div class="o-post-preview__subtitle">
+            Virtual - <span class="datetime"><time datetime="2020-07-16T15:00:00-0400">JUL 16, 2020</time>
+    <span>@</span>
+    <time datetime="2020-07-16T15:00:00-0400">
+        03:00 PM EDT
+    </time></span>
+        </div>
+        <div class="o-post-preview__description">
+            The Taskforce will present a high-level overview of the Taskforce’s mission, highlight trends from the comments received from the Request for Information and other public research.
+        </div>
+<div>
+    <ul class="m-tag-group" aria-label="Topics">
+        <li>
+            <a href="?topics=research" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Research</span>
+            </a>
+        </li>
+    </ul>
+</div>
+        </div>
+</article>
+                        <article class="o-post-preview" lang="en">
+    <div class="m-meta-header">
+        <div class="m-meta-header__item">
+            <span class="a-date">
+                <span class="datetime"><time datetime="2020-07-16T11:00:00-0400">JUL 16, 2020</time></span>
+            </span>
+        </div>
+    </div>
+    <div class="o-post-preview__content">
+        <time class="calendar-icon"
+            data-month="Jul"
+            data-day="16"
+            datetime="Thu Jul 16 11:00:00 2020"
+            aria-hidden="true">
+        </time>
+        <h3 class="o-post-preview__title">
+            <a href="/about-us/events/archive-past-events/conducting-supervisory-enforcement-work-during-pandemic/">Consumer Financial Protection Week: Conducting supervisory and enforcement work during a pandemic</a>
+        </h3>
+        <div class="o-post-preview__subtitle">
+            Virtual - <span class="datetime"><time datetime="2020-07-16T11:00:00-0400">JUL 16, 2020</time>
+    <span>@</span>
+    <time datetime="2020-07-16T11:00:00-0400">
+        11:00 AM EDT
+    </time></span>
+        </div>
+        <div class="o-post-preview__description">
+            This is a discussion about the Bureau’s prioritized assessment approach and how the Bureau is monitoring markets and institutions that may pose the greatest risk of consumer harm as a result of pandemic-related issues.
+        </div>
+<div>
+    <ul class="m-tag-group" aria-label="Topics">
+        <li>
+            <a href="?topics=disasters-and-emergencies" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Disasters and emergencies</span>
+            </a>
+        </li>
+        <li>
+            <a href="?topics=enforcement" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Enforcement</span>
+            </a>
+        </li>
+        <li>
+            <a href="?topics=supervision" class="a-tag-topic">
+                <span class="a-tag-topic__bullet" aria-hidden="true">•</span>
+                <span class="a-tag-topic__text">Supervision</span>
+            </a>
+        </li>
+    </ul>
+</div>
+        </div>
+</article>
                     <div class="block block--flush-top block--flush-bottom block--padded-top">
 <nav class="m-pagination"
          role="navigation"
@@ -2259,17 +2278,17 @@ The event is open to the public and will be streamed live on the Bureau’s YouT
             <label class="m-pagination__label">
                 Page
                 <span class="u-visually-hidden">
-                    4 out of 10 total pages
+                    4 out of 9 total pages
                 </span>
                 <input id="m-pagination__current-page-0"
                        class="m-pagination__current-page"
                        name="page"
                        type="number"
                        min="1"
-                       max="10"
+                       max="9"
                        pattern="[0-9]*"
                        inputmode="numeric"
-                       value="4"> of 10</label>
+                       value="4"> of 9</label>
             <button class="a-btn
                            a-btn--link
                            m-pagination__btn-submit"
